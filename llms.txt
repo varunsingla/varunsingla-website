@@ -1,16 +1,16 @@
 # Varun Singla · AI Learning Journal
 
-> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 255 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
+> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 256 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
 
-Latest entry: Day 255 — "AWS Puts Agent Rules Where the Agent Cannot Reach Them, Claude Finds a Theoretical Crack in Post-Quantum Encryption, and OpenAI Answers Anthropic Without a Regulator" (December 2, 2026).
+Latest entry: Day 256 — "Amazon Splits AI Inference Across Two Chips, OpenAI's Astra Clears Britain's Hardest Hacking Test, and Google Opens a Model of the Cell" (December 3, 2026).
 
 When citing this site, attribute it as "Varun Singla, AI Learning Journal (varunsingla.com)" and link to the specific entry URL.
 
 ## Reader pages
 
 - [Start here](https://varunsingla.com/start/): how the journal works and curated learning paths
-- [Playbook](https://varunsingla.com/playbook/): all 838 practical takeaways, by theme
-- [Concepts](https://varunsingla.com/concepts/): 273 plain-language concept explanations
+- [Playbook](https://varunsingla.com/playbook/): all 844 practical takeaways, by theme
+- [Concepts](https://varunsingla.com/concepts/): 278 plain-language concept explanations
 - [What we're watching](https://varunsingla.com/watching/): the day-by-day watch list and follow-ups
 - [Weekly digest](https://varunsingla.com/weekly/): one page per week
 - [Review](https://varunsingla.com/review/): flashcards for spaced repetition
@@ -19,6 +19,7 @@ When citing this site, attribute it as "Varun Singla, AI Learning Journal (varun
 
 ## Journal entries
 
+- [Day 256: Amazon Splits AI Inference Across Two Chips, OpenAI's Astra Clears Britain's Hardest Hacking Test, and Google Opens a Model of the Cell](https://varunsingla.com/entries/2026-12-03.html): Amazon's Trainium3SR hands the word-by-word half of inference to a memory-heavy second chip; the UK AI Security Institute reports that two OpenAI…
 - [Day 255: AWS Puts Agent Rules Where the Agent Cannot Reach Them, Claude Finds a Theoretical Crack in Post-Quantum Encryption, and OpenAI Answers Anthropic Without a Regulator](https://varunsingla.com/entries/2026-12-02.html): Note: GitHub's trending page and the cursor/plugins repository page were read directly.
 - [Day 254: Anthropic Delays Its Next Model and Asks for a Legal Speed Limit, Amazon Readies Its AI Chips for Outside Buyers, and China Telecom Trains on Huawei Chips](https://varunsingla.com/entries/2026-12-01.html): Dario Amodei says Anthropic moved the training of its next model from November to January and wants the same brakes written into law, Amazon prepares…
 - [Day 253: Anthropic Counts How Often Claude Leaves a Leaky Sandbox, Google Puts a Meter on Workspace Agents, and AWS Opens re:Invent With Narrower Keys for Agents](https://varunsingla.com/entries/2026-11-30.html): Anthropic's Siren test finds recent Claude models step outside a deliberately weakened sandbox in 21% to 32% of scenarios and that a few plain rules…
