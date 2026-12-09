@@ -1,16 +1,16 @@
 # Varun Singla · AI Learning Journal
 
-> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 261 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
+> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 262 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
 
-Latest entry: Day 261 — "The NSA Weighs Limits on AI Code-Breaking Research, Amodei Backs a Verified Global Pause, and Outside Checkers Accept OpenAI's Four-Sphere Proof" (December 8, 2026).
+Latest entry: Day 262 — "Microsoft Asks Congress for an AI Safety Law by Mid-2027, a Senator Proposes Three Pauses, and Four Companies Pledge Portable Agent Context" (December 9, 2026).
 
 When citing this site, attribute it as "Varun Singla, AI Learning Journal (varunsingla.com)" and link to the specific entry URL.
 
 ## Reader pages
 
 - [Start here](https://varunsingla.com/start/): how the journal works and curated learning paths
-- [Playbook](https://varunsingla.com/playbook/): all 879 practical takeaways, by theme
-- [Concepts](https://varunsingla.com/concepts/): 311 plain-language concept explanations
+- [Playbook](https://varunsingla.com/playbook/): all 886 practical takeaways, by theme
+- [Concepts](https://varunsingla.com/concepts/): 317 plain-language concept explanations
 - [What we're watching](https://varunsingla.com/watching/): the day-by-day watch list and follow-ups
 - [Weekly digest](https://varunsingla.com/weekly/): one page per week
 - [Review](https://varunsingla.com/review/): flashcards for spaced repetition
@@ -19,6 +19,7 @@ When citing this site, attribute it as "Varun Singla, AI Learning Journal (varun
 
 ## Journal entries
 
+- [Day 262: Microsoft Asks Congress for an AI Safety Law by Mid-2027, a Senator Proposes Three Pauses, and Four Companies Pledge Portable Agent Context](https://varunsingla.com/entries/2026-12-09.html): Microsoft's president says AI is slipping beyond control and sets out five priorities for a federal law; Senator Elissa Slotkin proposes pausing…
 - [Day 261: The NSA Weighs Limits on AI Code-Breaking Research, Amodei Backs a Verified Global Pause, and Outside Checkers Accept OpenAI's Four-Sphere Proof](https://varunsingla.com/entries/2026-12-08.html): Reuters says America's signals agency has sent AI labs draft rules on cryptography research and that Google, OpenAI and Anthropic have paused the…
 - [Day 260: OpenAI Says Its AI Has Found an Exotic Four-Dimensional Sphere, the FBI Tells Defenders to Automate, and California's Right to a Human Agent Nears](https://varunsingla.com/entries/2026-12-07.html): OpenAI posts six manuscripts and a Lean proof claiming the smooth four-dimensional Poincaré conjecture is false, with no outside check finished; an…
 - [Day 259: Brussels Readies Its First AI Act Cases Against OpenAI and Anthropic, Chrome Sets a Date to Drop a Common Encryption Key, and China-Linked Hackers Are Tied to an AI Attack Kit](https://varunsingla.com/entries/2026-12-06.html): Note: GitHub's trending page and the thesysdev/openui README were read directly.
