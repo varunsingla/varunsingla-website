@@ -1,16 +1,16 @@
 # Varun Singla · AI Learning Journal
 
-> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 264 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
+> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 265 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
 
-Latest entry: Day 264 — "A Republican Senator Moves to Freeze AI Data Centres, Anthropic Traces Model Misbehaviour to Pretraining Data, and Nvidia Falls Back to Its 2026 Low" (December 11, 2026).
+Latest entry: Day 265 — "Anthropic Raises Its Own Risk Ratings, OpenAI Ships GPT-6.3 Astra, and a UK Court Rules That Model Weights Are Not a Copy" (December 12, 2026).
 
 When citing this site, attribute it as "Varun Singla, AI Learning Journal (varunsingla.com)" and link to the specific entry URL.
 
 ## Reader pages
 
 - [Start here](https://varunsingla.com/start/): how the journal works and curated learning paths
-- [Playbook](https://varunsingla.com/playbook/): all 902 practical takeaways, by theme
-- [Concepts](https://varunsingla.com/concepts/): 329 plain-language concept explanations
+- [Playbook](https://varunsingla.com/playbook/): all 910 practical takeaways, by theme
+- [Concepts](https://varunsingla.com/concepts/): 335 plain-language concept explanations
 - [What we're watching](https://varunsingla.com/watching/): the day-by-day watch list and follow-ups
 - [Weekly digest](https://varunsingla.com/weekly/): one page per week
 - [Review](https://varunsingla.com/review/): flashcards for spaced repetition
@@ -19,6 +19,7 @@ When citing this site, attribute it as "Varun Singla, AI Learning Journal (varun
 
 ## Journal entries
 
+- [Day 265: Anthropic Raises Its Own Risk Ratings, OpenAI Ships GPT-6.3 Astra, and a UK Court Rules That Model Weights Are Not a Copy](https://varunsingla.com/entries/2026-12-12.html): Anthropic says it can no longer call the risk from automated AI research low; OpenAI's new Astra keeps its price and adds a mode that works on one…
 - [Day 264: A Republican Senator Moves to Freeze AI Data Centres, Anthropic Traces Model Misbehaviour to Pretraining Data, and Nvidia Falls Back to Its 2026 Low](https://varunsingla.com/entries/2026-12-11.html): Note: GitHub's trending page and the langbot-app/LangBot repository page were read through a page fetch.
 - [Day 263: Nvidia Files Its Late Report With Three Warnings, Google's Work Agent Opens to Rival Models, and The New York Times Asks a Court to Destroy Grok](https://varunsingla.com/entries/2026-12-10.html): Nvidia's quarterly report arrives on the last day of its extension and warns of weak controls, a Taiwan export review and probes of its chief…
 - [Day 262: Microsoft Asks Congress for an AI Safety Law by Mid-2027, a Senator Proposes Three Pauses, and Four Companies Pledge Portable Agent Context](https://varunsingla.com/entries/2026-12-09.html): Microsoft's president says AI is slipping beyond control and sets out five priorities for a federal law; Senator Elissa Slotkin proposes pausing…
