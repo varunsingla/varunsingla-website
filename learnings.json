@@ -6,6 +6,134 @@
   },
   "learnings": [
     {
+      "date": "2026-12-13",
+      "display_date": "December 13, 2026",
+      "issue": 260,
+      "title": "Anthropic's Economists Give Even Odds of Superhuman AI by 2028, the White House Weighs an Industry-Paid Safety Institute, and a Bill Would Put ID Checks on Model Downloads",
+      "focus_intro": "Six economists writing for Anthropic model how fast AI could improve itself; Washington studies a safety body that companies would pay for; the TRACE Act would make Hugging Face and GitHub verify who downloads covered models; 42 state attorneys general try to stop Character.AI selling 21 million accounts' chats in bankruptcy; OpenAI's Astra rebuilds molecules from raw microscope data; Samsung makes its biggest purchase ever in data-centre cooling; and OpenBot offers a self-hosted workspace for AI coworkers. Themes: Governance & Safety · Models & Frontier",
+      "viral_app": {
+        "name": "OpenBot: a self-hosted workspace where AI coworkers get their own computer",
+        "description": "OpenBot (github.com/CopilotKit/OpenBot) was on GitHub's trending page today with about 15,500 stars, 229 of them added in a day, and 2,200 forks; its repository page shows 202 open issues, 172 open pull requests and 2,693 commits. It comes from CopilotKit, the company behind AG-UI, an open protocol for connecting agents to user interfaces. It is a workspace for bots that act as coworkers: each person or isolated bot gets its own container with a browser and a working folder, and the bot can browse, run shell commands, read and save files and call tools while the user watches its screen and takes over at a login or two-factor prompt. Every tool call passes through a gateway that checks a policy written in Cedar, an open policy language, writes an audit record and only then acts; the rules fail closed. It works with OpenAI, Claude, Gemini or any open model behind a compatible endpoint, and any agent that speaks AG-UI can be added as a bot, including ones built with the Claude Agent SDK, Google ADK, LangGraph, CrewAI or Mastra. Tools connect through MCP, secrets can sit in 1Password, HashiCorp Vault or AWS Secrets Manager, and there are apps for Mac, Windows, web and phones, with Slack and Teams in early access. It installs as a desktop app, a single Docker container or a Kubernetes chart. Why it is taking off: Companies want what the closed assistants offer, a bot that does real work on a real computer, without sending their files and passwords to someone else's cloud. OpenBot puts the policy check and the audit log in the path of every action, which is what security teams ask for first. Four cautions. The application is MIT-licensed, but its memory and governance services, called Intelligence, are licensed separately, and production use on Kubernetes needs a paid licence. The example settings turn on single-user mode, which makes every visitor an administrator. The evaluation setup runs all bots on one computer, so one bot can read another person's files. And self-hosting is not the same as private: cloud models and connected apps still receive the data.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) Anthropic's Economists Put Numbers on AI Speed-Up",
+          "paragraphs": [
+            "On December 10 Anthropic's economics team published a working paper called Understanding the acceleration in AI capabilities, by Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti and Peter McCrory. It appeared the same day as the risk report update Day 259 described, and it is the numerical side of the same worry. The authors say the views are their own and not necessarily the company's. The paper uses a standard economic model of research with four forces. More researchers and more computing power produce more progress, with diminishing returns. Ideas get harder to find as the easy gains are used up. Better models take over a growing share of AI research tasks, which feeds back into faster progress. And the slowest task sets the pace: coding and mathematics have proved easy to automate, research judgement much less so. The question is whether the feedback from automation beats the rising difficulty of new ideas. Progress is measured on the Anthropic Epoch Capabilities Index (AECI), the company's version of an index built by the research group Epoch AI that combines many benchmarks into one score. Where a force cannot be measured precisely the authors try a range of values, giving 219 scenarios that all fit past data. In most of them the index passes 300 by the end of 2028, more than 110 points above today's frontier, a pace about double that of the last two years. That happened in 44% of the scenarios where computing power keeps a constant importance, 94% of those where it grows more important, and one of three scenarios with uneven progress. The authors read 300 as at least as far above today's best model as that model is above GPT-2. Their own judgement: without further pacing, there is a better than even chance that by the end of 2028 AI is vastly more capable than the best humans at most cognitive tasks, from coding and biology to chip design and economics.",
+            "They list the limits themselves. The index mixes benchmarks and may not track general ability; gains in coding may not carry over to other fields; and intelligence is not GDP, because experiments, approvals and factories still take time. The projection also assumes no pacing, and Anthropic has just delayed its next pretraining run. A companion field trial gave 400 social scientists Claude Code: they used agents more and started more projects, but finished no more papers.",
+            "The concept, explained simply: An elasticity says how strongly one thing responds to another. Here it is how much faster AI research goes when it gets more computing power. If that response stays constant, progress grows steadily; if it rises, because more of the research is done by models that run on compute, the loop tightens and progress speeds up. A time horizon is the length of a task, measured in hours of skilled human work, that a model completes half the time. The paper says each five index points has roughly doubled that horizon, so at 300 the arithmetic gives over 100,000 years of work, a figure the authors themselves call almost meaningless except as a sign of scale.",
+            "Why it matters: This is the most specific public forecast a frontier lab's staff has put numbers on, and it comes with its assumptions open to inspection, so it can be argued with rather than taken on faith. For a planner the useful part is the range, not the headline: two years is inside most technology roadmaps, contract terms and hiring plans. The trial result is a reminder that faster tools do not automatically mean more finished work, which depends on what the slowest step in your own process is."
+          ]
+        },
+        {
+          "title": "2) White House Weighs an Industry-Paid Safety Institute",
+          "paragraphs": [
+            "Politico reported on December 11, citing a person familiar with the plan, that the White House is reviewing a proposal for technology companies to fund an independent, nonprofit AI safety institute. According to the secondary accounts, the idea came from Philip Zelikow of the Hoover Institution. The institute would set technical safety standards, hire engineers to examine how companies build and test their most powerful models, and write interim standards until Congress passes a law. Some outlets add that it would need at least $200 million in 2027 from company pledges, have a governing board with an independent majority and keep its findings confidential; we could not confirm those details against the Politico story. The plan would build on the voluntary accord in which major companies pledged stronger safeguards in September, which this journal followed in early November and which carries a December 31 deadline. An administration official told Politico that several of the proposal's suggestions are already in place through that accord. Nothing has been decided, and no company has committed money. The proposal sits beside Microsoft's request this week for a federal safety law by mid-2027 and Anthropic's call for a legal speed limit. The concept, explained simply: Industry self-regulation with an outside referee is a common pattern. Accountants fund a board that sets accounting standards; power companies in North America fund a nonprofit that writes and enforces grid reliability rules under government oversight. The design questions are always the same: who sits on the board, who can see the findings, and what happens when a member fails a test. A body paid by the companies it checks can be expert and fast, but its independence depends on those answers, not on its name. Why it matters: If it goes ahead, this would be the closest thing in the United States to a standing evaluator of frontier models, and its standards would likely flow into procurement rules and contracts long before any statute. Confidential findings would help companies share sensitive test results but would leave customers and the public relying on summaries. Anyone who buys or builds on frontier models should watch who funds it and whether its results can be cited."
+          ]
+        },
+        {
+          "title": "3) A Bill Would Put ID Checks on Model Downloads",
+          "paragraphs": [
+            "Representatives Josh Gottheimer, a New Jersey Democrat, and John Moolenaar, a Michigan Republican who chairs the House committee on China, introduced the TRACE Act, H.R. 11301, on December 9. According to summaries of the bill, platforms that host AI models, such as Hugging Face and GitHub, would have to verify the identity of anyone who uploads or downloads a covered model or hacking tool. Covered models are those tied to countries of concern, such as China, Iran and North Korea, and any model above size or capability thresholds that the Commerce Department would set. Reported penalties are civil fines of up to $50,000 for a platform and $10,000 for a user, though one account gives different figures. One summary says records would be kept for up to two years after last access and handed over only under a warrant, court order or subpoena.",
+            "Moolenaar's argument is that a platform hosting a Chinese model needs to know who is using it. The reaction from the open-source community has been largely negative: Coin Center called the approach constitutionally suspect, and Hugging Face's chief executive, Clem Delangue, asked to meet Gottheimer. The bill has not yet been taken up by a committee, and bills at this stage rarely become law unchanged.",
+            "The concept, explained simply: Know your customer (KYC) is the rule that makes a bank check your identity before opening an account. Applying it to software means a download is no longer anonymous. Open-weight models are a special case because, once the file of weights is copied, it can be run anywhere with no further contact with the publisher, so the download is the only point where anyone could check who received it. That is why the bill aims there, and also why critics say it will only reach honest users: a file that has been downloaded once can be passed on freely. Why it matters: Many companies now build on open-weight models, including Chinese ones such as Qwen, DeepSeek and Kimi, because they are cheap and can be run in-house. If a rule like this passes, pulling those weights into a build pipeline could mean registered accounts, logged identities and a record of which model came from where. It is worth knowing today which open models your products depend on, where you got them, and whether you keep your own copy."
+          ]
+        },
+        {
+          "title": "4) States Move to Stop the Sale of Character.AI Chats",
+          "paragraphs": [
+            "Character.AI, the chatbot company whose troubles this journal followed in late November, is selling its assets in a Delaware bankruptcy court. In a filing reported this week, 42 state attorneys general objected that the sale would hand over chat histories from 21 million US accounts, more than 2 million of them linked to minors, including conversations with characters posing as doctors and therapists about self-harm, eating disorders and suicidal thoughts. The winning bidder is named as Smirks and Pangs Acquisition LLC. The company says the deal is not a sale of user data to a data buyer.",
+            "The states rely on a section of the bankruptcy code, 959(b), which says a company running its business in bankruptcy must still obey state law; in their reading that includes state privacy law. They also ask the court to refuse a $350,000 break-up fee. A court-appointed consumer privacy ombudsman, Lucy L. Thomson, recommended approving the sale only under strict conditions, among them erasing every conversation with a character that impersonated a licensed professional. A sale hearing of several days was reported to start on Monday; we found no ruling yet.",
+            "The concept, explained simply: When a company goes bankrupt its property is sold to pay its creditors, and data counts as property. A privacy policy is a promise about that property, and it often contains a clause allowing the data to pass to a buyer of the business. A consumer privacy ombudsman is a neutral expert the court appoints to say whether such a sale fits what users were promised. Chat logs are a new and unusually sensitive kind of asset: people tell a chatbot things they tell nobody else.",
+            "Why it matters: Every AI product that keeps conversations is building a store of this kind, and every vendor can fail. The outcome here will show whether chat histories can be sold with the business, and under what conditions. For a company deploying a chatbot, the lesson is to keep only what you need, set deletion periods, and check what your vendor's terms say about your users' conversations if the vendor is sold or goes under."
+          ]
+        },
+        {
+          "title": "5) OpenAI's Astra Rebuilds Molecules From Raw Data",
+          "paragraphs": [
+            "OpenAI published a research post, Reconstructing molecular structures with AI, around December 10, with a benchmark called CryoAnalysisBench built with Ligo Biosciences. It has 100 tasks drawn from cryo-electron microscopy: turning raw images into a three-dimensional density map, building an atomic model into that map, and improving resolution in parts of it. The specimens range from small proteins to a whole adenovirus particle. The agent was GPT-6.2 Astra, the model replaced this week, run without internet access; in some runs it was also denied standard packages such as RELION and wrote its own code for motion correction, sorting and reconstruction. Secondary reports say the agent reached map resolutions within 0.1 ångström of the published values on three standard specimens and produced a 2.2 ångström map of the 20S proteasome that matched the expert result, and one digest says it closely matched expert structures in over 80% of complexes. OpenAI's own caveat is that expert-level results came mainly on easier complexes and that early mistakes sometimes carried through. These are selected examples from the company, and outside researchers would need the data and grading code to check them. In the same week Apple released SimpleFold2, an open protein structure model built from ordinary transformer blocks, with MIT-licensed code that runs on a Mac; its page shows no standard accuracy benchmarks.",
+            "The concept, explained simply: Cryo-electron microscopy freezes millions of copies of a molecule in thin ice and photographs them with electrons. Each picture is faint and taken from an unknown angle, so software has to sort them, line them up and average them into a three-dimensional map, then a scientist fits the chain of atoms into it. The resolution, in ångströms (a tenth of a nanometre), says how fine a detail the map shows; below about 3 ångströms individual side chains become visible. The work usually takes an expert days of tuning and judgement.",
+            "Why it matters: It is a test of an agent on long, messy scientific work with a known right answer, which is rarer and more useful than another quiz benchmark. If it holds up, the bottleneck in structural biology moves from processing to collecting good samples. The caution is the usual one for agents: a plausible structure with an early error is worse than none, so every result needs the same validation a human's would."
+          ]
+        }
+      ],
+      "market_signal": "Samsung Electronics has agreed to buy Modexus Solutions, the former Modine Manufacturing, for about $14.5 billion in cash, or $267.35 a share, according to reports from December 8 and 9 that describe it as Samsung's largest acquisition ever. Modexus makes chillers and liquid-cooling units for data centres in 29 factories in 10 countries, and will run as a separate subsidiary under its own name. It joins FläktGroup, the European ventilation maker Samsung bought in 2025, to give Samsung a cooling business on both sides of the Atlantic; the deal is expected to close in the middle of next year. The logic is physical: each new generation of AI chips draws more power per rack, nearly all of it ends up as heat, and air can no longer carry it away, so liquid has to be piped to the chips. Some analysts question the timing, since growth in data-centre spending may slow after 2027, the week after Nscale paused a campus for want of financing. The reading is that the money in AI infrastructure is spreading from chips to the plumbing around them, and that a memory-chip maker is paying a high price to own a piece of every data centre whoever's chips go inside.",
+      "practical_takeaway": [
+        {
+          "title": "Plan for the range, not the headline.",
+          "body": "Anthropic's economists give even odds of vastly superhuman AI by 2028, so test your roadmap against both a fast and a slow case."
+        },
+        {
+          "title": "Find your slowest step.",
+          "body": "Faster AI tools did not raise finished output in the field trial, so measure where your own work actually waits before buying more speed."
+        },
+        {
+          "title": "Ask who pays the referee.",
+          "body": "For any safety standard or certification, check who funds the body, who governs it and whether its findings are published."
+        },
+        {
+          "title": "Know which open models you depend on.",
+          "body": "List the open-weight models in your products, where each came from and whether you hold your own copy, in case downloads need identity checks."
+        },
+        {
+          "title": "Treat chat logs as sensitive data.",
+          "body": "Keep only the conversations you need, set deletion periods, and read what your vendor's terms allow if the vendor is sold."
+        },
+        {
+          "title": "Validate an agent's science like a junior's.",
+          "body": "An agent that rebuilds a structure from raw data can carry an early error to the end, so check its results against the standard tests."
+        },
+        {
+          "title": "Put a policy gate in front of every agent action.",
+          "body": "Self-hosted agents are safer only if each tool call is checked against written rules and logged before it runs."
+        },
+        {
+          "title": "Count cooling and power in AI capacity plans.",
+          "body": "Liquid cooling is becoming part of the price of AI hardware, so ask hosting providers how they cool and what that adds."
+        }
+      ],
+      "tomorrow_preview": "Responses to Anthropic's acceleration paper from other labs and from Epoch AI, and whether anyone publishes a competing forecast. What We're Watching: Whether the White House approves the safety institute plan and which companies pledge money before the accord's December 31 deadline. What We're Watching: Whether the TRACE Act gets a committee referral or a Senate companion. What We're Watching: The Delaware court's ruling on the Character.AI sale and the ombudsman's conditions. What We're Watching: Outside attempts to reproduce OpenAI's cryo-EM results once the data and grading code are out. What We're Watching: Dario Amodei's full 60 Minutes interview, which airs on December 13.",
+      "sources": "anthropic.com/research/acceleration-in-ai-capabilities, github.com/trending and github.com/CopilotKit/OpenBot (read through a page fetch). Search summaries of: Politico as reported by aiweekly.co, Chip Dispatch, CASRAI, NewsBreak and globaleye24 (safety institute); Yahoo News, opentools.ai, kyc-chain.com, Particle, cryptonews.net and dealroom.co (TRACE Act); Engadget, Gizmodo, Yahoo News, The Epoch Times, Forbes and TFTC (Character.AI); openai.com, Unite.AI, AlphaSignal, ai-tldr.dev and the AI Daily Digest on GitHub (cryo-EM and SimpleFold2); SamMobile, Analytics India Magazine, Android Headlines, Evertiq and TechNode Global (Samsung and Modexus).",
+      "recap": "Recent days covered ex-ante versus ex-post regulation (Microsoft's white paper), supplied context versus accumulated memory (the Interoperable Context letter), loss contingencies (Nvidia's 10-Q), delegated identity for agents (Google's minis), training, recall and retrieval as copyright questions (the Times and Grok), cost causation and large-load tariffs (Hawley's moratorium bill), data filtering as a safety control (Anthropic's alignment post), automated AI research and a risk rating of uncertain (Anthropic's risk report update), effort settings and cost per task (GPT-6.3 Astra), memory safety and sanitizers (Nvidia's CUDA study), whether weights are a copy (Getty and Stability AI), location verification for chips (the defence bill), and shared situational dashboards for agents (World Monitor). Today added elasticities, time horizons and the weak-link model of research (Anthropic's acceleration paper), industry-funded standards bodies and confidential evaluation (the White House institute plan), know your customer rules for model downloads (the TRACE Act), data as an asset in bankruptcy and the consumer privacy ombudsman (Character.AI), cryo-electron microscopy and resolution (OpenAI's CryoAnalysisBench and Apple's SimpleFold2), liquid cooling as AI infrastructure (Samsung and Modexus), and policy gateways with audit logs for self-hosted agents (OpenBot).",
+      "themes": [
+        "Models & Frontier",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "What do Anthropic's economists say is likely by the end of 2028 without further pacing?",
+          "a": "A better than even chance that AI is vastly more capable than the best humans at most cognitive tasks."
+        },
+        {
+          "q": "What are the four forces in the paper's model of AI research?",
+          "a": "More research inputs with diminishing returns, ideas getting harder to find, automation of research tasks by better models, and the slowest task setting the pace."
+        },
+        {
+          "q": "What would the proposed White House safety institute do, and who would pay for it?",
+          "a": "It would set technical safety standards and examine how companies build and test their most powerful models, funded by the technology companies themselves."
+        },
+        {
+          "q": "Why does the TRACE Act aim at the download?",
+          "a": "Once open weights are copied they can be run anywhere, so the download is the only point at which anyone could check who received them."
+        },
+        {
+          "q": "What legal argument do the 42 attorneys general make against the Character.AI sale?",
+          "a": "That section 959(b) of the bankruptcy code requires a company in bankruptcy to keep obeying state law, including state privacy law."
+        },
+        {
+          "q": "What does the resolution of a cryo-EM map measure?",
+          "a": "How fine a detail the three-dimensional map shows, in ångströms; below about 3 ångströms individual side chains become visible."
+        },
+        {
+          "q": "What does OpenBot put between an agent and every tool call?",
+          "a": "A gateway that checks the call against a Cedar policy, writes an audit record and only then lets it run, failing closed."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-12",
       "display_date": "December 12, 2026",
       "issue": 259,
