@@ -6,6 +6,114 @@
   },
   "learnings": [
     {
+      "date": "2026-12-17",
+      "display_date": "December 17, 2026",
+      "issue": 262,
+      "title": "Skydive Lets ChatGPT Drive a Mac by Voice, Nvidia Stops Selling Even Legal Chips to China, and Anthropic Puts AI's Productivity Boost at Under One Point",
+      "focus_intro": "OpenAI's Skydive and Google's now-free Gemini computer use; Anthropic's Economic Index on AI and US productivity; Nvidia's pause on export-compliant chips for China ahead of Lutnick's Senate hearing; a suspected AI agent exploiting a Citrix NetScaler flaw days after the patch; Oracle's $638 billion backlog and negative cash flow; and Decepticon, an open-source autonomous red-team agent.",
+      "viral_app": {
+        "name": "Decepticon: an open-source autonomous red-team agent that attacks only targets you approve",
+        "description": "Decepticon (github.com/BitterSecurity/Decepticon) gained about 2,600 stars in a day and was among the fastest risers on GitHub's trending page, at about 18,000 stars and 3,100 forks under the Apache-2.0 licence, with 2,296 commits. It is a team of 16 specialist agents, organised by the stages of an attack: an orchestrator, reconnaissance, exploitation, post-exploitation, vulnerability research and specialists for Active Directory, cloud, smart contracts and reverse engineering, each starting a task with a fresh context window. Commands run in an isolated Kali Linux sandbox on a separate network from the control plane, in persistent terminal sessions so that interactive tools can be driven, and findings are stored in a graph database. It is built on LangGraph with LiteLLM as the model gateway, works with Anthropic, OpenAI, Google, DeepSeek, Mistral and others or with local models through Ollama, and can be added as an MCP server to Claude Code or Codex. The README reports passing 102 of 104 XBOW validation benchmarks, a figure the project measured itself. Why it is taking off: it arrived in the same week a suspected AI agent was caught exploiting a fresh Citrix flaw, and security teams want to run the same kind of tool against their own systems before an attacker does. Every engagement starts from an operator-approved target and rules of engagement, and the project tells users not to run it against any system without written permission from its owner. Two cautions: the installer is a script piped from the internet, so read it first, and an agent that can open shells must only run in an environment you are allowed to test.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) Skydive and Gemini: Computer-Use Agents Go Mainstream",
+          "paragraphs": [
+            "OpenAI launched Skydive on Monday, December 14, inside the ChatGPT desktop app for macOS, according to 9to5Mac, VentureBeat, TechRepublic and OpenAI's developer forum. It is an agent that watches the screen and operates the Mac, clicking, typing and switching between apps, while you talk to it or type, and you can change the instructions in the middle of a task. OpenAI says it responds 17 times faster on its Default setting and 26 times faster on its Fastest setting than its earlier computer-use feature, in its own tests; one report cites a task that took about 2 minutes instead of 11. It runs on GPT-6.1 Terra, needs macOS 26 or later plus screen-recording and accessibility permissions, and is rolling out to Pro subscribers outside the EEA, the UK and Switzerland and to Business Premium users worldwide; Windows and Enterprise accounts are not included yet. Use counts against existing ChatGPT and Codex limits. Reports disagree on privacy: one says screen images and audio are not saved, another that OpenAI's launch materials do not confirm this. A day later, on December 15, Google made computer use in its Gemini app for Mac free for personal accounts aged 18 and over in the US, India, Japan and Korea, in English, according to Digital Trends, Unite.AI and others. It had been paid-only since its launch on November 19. Gemini for Mac can now also connect to Apple Mail, Notes, Reminders, Calendar and Messages, starting in the US. Users choose which apps Gemini may touch, watch it work in the chat and can stop it with one click. Whether the free tier has usage limits was not stated. The concept, explained simply: A computer-use agent works the way a person does: it looks at a screenshot, decides where to click or what to type, acts, and looks again. That loop lets it use any program, even one with no API, but each step costs a model call, which is why earlier versions were slow. Speed comes from smaller, faster models and from streaming the screen continuously instead of taking separate pictures. Voice turns it into something closer to directing an assistant over your shoulder than writing a prompt. Why it matters: An agent that can click anything on a machine has the same reach as the person logged in: their email, their files, their bank tabs. Within one week two of the biggest labs put that power on ordinary desktops, one of them for free. For companies the work is now governance: decide which managed devices may run such agents, which apps they may open, and whether screen data leaves the device, before staff install them on their own."
+          ]
+        },
+        {
+          "title": "2) Anthropic Measures AI's Boost to US Productivity",
+          "paragraphs": [
+            "Anthropic published a new Economic Index report this week covering 63 US industries, according to The Decoder, Cryptopolitan, DEV Community and other summaries; we could not open the report itself. Output per hour in the industries most exposed to AI has risen more than 20% since late 2022, against about 3% in less exposed ones, and since 2025 the most exposed quarter of industries has seen productivity growth speed up about 6 percentage points more than the rest. Anthropic treats those as descriptive gaps, not proof that AI caused them. After adjusting for interest rates, trade exposure and other factors, its cautious estimate is that AI added 0.3 to 1 percentage point a year to US labour-productivity growth from 2025. A simple extrapolation would give 4.4 points, which the company treats as an upper bound. Coverage says the gains have not yet shown up in pay, and that employment in exposed industries has not fallen in a way the data can separate from other causes. The report follows Anthropic's economists giving even odds of superhuman AI by 2028 (Day 260). The concept, explained simply: Labour productivity is output divided by hours worked. If a country's productivity grows 1.5% a year and AI adds one point, that is a large change: compounded over a decade, it is roughly a tenth more output from the same work. Correlation is not causation: industries that adopt AI first, such as software and finance, may have been growing faster anyway, so economists adjust for other influences and report a range rather than one number.",
+            "Why it matters: It gives a sober benchmark between the hype and the scepticism: real, measurable gains, but so far a fraction of what the most exposed industries show. For a manager it is a reminder that AI's benefit shows up in tasks, not whole jobs, so the gains you can bank come from redesigning specific workflows and measuring output per hour on them, not from buying licences."
+          ]
+        },
+        {
+          "title": "3) Nvidia Stops Shipping Even Export-Compliant Chips to China",
+          "paragraphs": [
+            "Reuters reported on December 15, citing people familiar with the matter, that Nvidia has told Chinese customers it is suspending shipments of several AI chips it is legally allowed to sell there. TechCrunch and the South China Morning Post list four models, including the L20, RTX Pro 5000 and RTX Pro 6000D, mainly used for inference, and Reuters adds that Nvidia cancelled small December shipments of a new RTX Pro 5500. The sources did not say why or for how long. Coverage links the pause to scrutiny of Jensen Huang after he admitted that Nvidia chips had been smuggled into China (Day 251), but that link is not confirmed. One report puts more than $35 billion of orders at risk, a figure we could not check. Commerce Secretary Howard Lutnick is due to testify on Nvidia and chip export controls before the Senate Banking Committee on December 17.",
+            "The concept, explained simply: Export controls set a performance line: chips above it need a licence to go to China, chips below it can be sold freely. Chipmakers have designed cut-down products to sit just under the line. A company can still choose not to sell a legal product, for example to avoid the appearance of helping a rival military, or because it expects the rules to tighten and does not want to be caught holding orders it cannot fill. That is a voluntary halt, and it can move faster than the law.",
+            "Why it matters: Supply of AI hardware is now shaped by political risk as much as by price and capacity. For buyers anywhere, a supplier's ability to deliver can change overnight without any change in the rules, so contracts for chips and cloud capacity need clauses for export changes and a second source. For China it pushes demand further toward Huawei's chips, as China Telecom's training run showed (Day 248)."
+          ]
+        },
+        {
+          "title": "4) A Suspected AI Agent Exploits a Citrix Flaw Days After the Patch",
+          "paragraphs": [
+            "Citrix disclosed 14 vulnerabilities in its NetScaler products on December 10, six of them critical, and released fixes. One, CVE-2026-141110, is an authentication bypass in the NetScaler SVM management interface rated 9.4 out of 10. Public exploit code appeared on December 13, and on December 15 the threat-intelligence firm Defused Cyber said a suspected AI penetration-testing agent had used it against one of its decoy appliances about 54 hours later, then spent roughly six uninterrupted hours mapping the system, copying configuration files and opening remote shells. Defused is the only source for the timeline and for the AI label, which rests on the attacker's pace and behaviour; it has published no more than a post on X, and the target was a decoy, not a customer system. The Cloud Security Alliance used the case to argue that patch windows must shrink.",
+            "The concept, explained simply: A patch is also a map: once a fix is public, attackers compare the old and new code to find the flaw, and the time between patch and attack has been shrinking for years. A management interface is the control panel of a device; it should never be reachable from the internet, because whoever gets into it controls the box. An AI agent does not need to be brilliant to be dangerous here: it only has to run a public exploit and then keep exploring patiently, without a break, faster than a human team would. Why it matters: If exploitation now follows public code within days, a monthly patch cycle for edge devices such as VPNs and gateways is too slow. The cheaper fix is often architectural: take management interfaces off the internet so that a new flaw cannot be reached at all. It also fits the federal order to inventory exposed systems within 30 days (Day 261)."
+          ]
+        }
+      ],
+      "market_signal": "Oracle reported its fiscal second quarter on December 14, as previewed on Day 261; according to its release and Investing.com, revenue was $22.09 billion and adjusted earnings $2.04 a share, both ahead of forecasts; cloud infrastructure revenue rose 146% to $10.0 billion, and remaining performance obligations ended the quarter at $638 billion, below the $664 billion of August. Capital spending was about $30.8 billion in the quarter and $59.3 billion in six months, and free cash flow was about negative $24.4 billion. Oracle kept its full-year capital spending guidance of $90 billion to $95 billion, expects free cash flow of about negative $5 billion in the second half and positive free cash flow again by the second half of its 2028 fiscal year. It completed a $20 billion raise, half in new shares at $116 and half in senior notes. Shares rose up to 6% after hours in one report, while another noted they stayed close to their 52-week low of $92.27 a share. The reading: demand is real, but the market is paying for the build-out in new shares and debt, and a shrinking backlog alongside record spending is the number to watch.",
+      "practical_takeaway": [
+        {
+          "title": "Write a policy for desktop agents now.",
+          "body": "Decide which devices may run computer-use agents, which apps they may open and whether screen data may leave the machine before staff adopt them."
+        },
+        {
+          "title": "Give agents the narrowest app access.",
+          "body": "Both Skydive and Gemini let you choose what the agent can touch; start with one app and widen only after reviewing what it did."
+        },
+        {
+          "title": "Measure AI gains task by task.",
+          "body": "Track output per hour on the specific workflows you change, since economy-wide gains are still under one point a year."
+        },
+        {
+          "title": "Add an export-change clause to hardware contracts.",
+          "body": "A supplier can halt even legal shipments overnight, so plan a second source for chips and cloud capacity."
+        },
+        {
+          "title": "Take management interfaces off the internet.",
+          "body": "A flaw that cannot be reached cannot be exploited, however fast the attacker's agent is."
+        },
+        {
+          "title": "Patch edge devices in days, not weeks.",
+          "body": "Public exploit code now turns into attacks within about two days of release."
+        },
+        {
+          "title": "Red-team yourself with permission.",
+          "body": "Tools such as Decepticon can test your own systems, but only inside an approved scope with written authorisation."
+        }
+      ],
+      "tomorrow_preview": "Howard Lutnick's Senate Banking testimony on Nvidia and chip export controls, and whether Nvidia explains its China pause. What We're Watching: Whether Skydive reaches Windows or Enterprise accounts, and what OpenAI confirms about screen data retention. What We're Watching: Whether Citrix or other security firms confirm the AI attribution in the NetScaler attack. What We're Watching: Reactions from economists to Anthropic's productivity estimate. What We're Watching: Whether the voluntary safety accord's December 31 deadline produces company pledges.",
+      "sources": "github.com/trending and github.com/BitterSecurity/Decepticon (read through a page fetch). Search summaries of: 9to5Mac, VentureBeat, TechRepublic, TechNewsWorld, Yahoo Tech and the OpenAI Developer Community (Skydive); Digital Trends, Unite.AI, alphasignal.ai and SmartScope (Gemini for Mac); The Decoder, Cryptopolitan, DEV Community, mlq.ai and ai.info (Anthropic Economic Index); Reuters via Yahoo Finance and Euronext, CNBC, TechCrunch, the South China Morning Post and The Manila Times (Nvidia); Defused Cyber as reported by Cloud Security Alliance Labs, itnerd.blog, cryptobriefing.com and letsdatascience.com (Citrix NetScaler); PR Newswire, Investing.com, TradingKey and Vested Finance (Oracle).",
+      "recap": "Recent days covered industry-funded standards bodies (the White House institute plan), know your customer rules for model downloads (the TRACE Act), policy gateways for self-hosted agents (OpenBot), trained versus written systems and estimates of catastrophic risk (Amodei on 60 Minutes), security clearances and soft nationalization (the Axios report), attack surface inventories (NSPM-19), operational technology and human-approved remediation (Hitachi and Sakana AI), remaining performance obligations (Oracle's preview) and hardware fit for open models (llmfit). Today added the see-act loop of computer-use agents (OpenAI's Skydive and Google's Gemini for Mac), labour productivity and correlation versus causation (Anthropic's Economic Index), export thresholds and voluntary sales halts (Nvidia and China), patch diffing and exposed management interfaces (the Citrix NetScaler attack), backlog, capital spending and equity financing (Oracle's results), and multi-agent red teaming in a sandbox (Decepticon).",
+      "themes": [
+        "Infrastructure & Economics",
+        "Models & Frontier"
+      ],
+      "quiz": [
+        {
+          "q": "How does a computer-use agent operate a program that has no API?",
+          "a": "It looks at the screen, decides where to click or what to type, acts and looks again, the way a person does."
+        },
+        {
+          "q": "Who can use OpenAI's Skydive at launch?",
+          "a": "ChatGPT Pro subscribers outside the EEA, the UK and Switzerland, and Business Premium users worldwide, on macOS 26 or later."
+        },
+        {
+          "q": "What is Anthropic's cautious estimate of AI's effect on US productivity?",
+          "a": "That AI has added 0.3 to 1 percentage point a year to US labour-productivity growth since 2025."
+        },
+        {
+          "q": "What is unusual about the chips Nvidia stopped shipping to China?",
+          "a": "They are chips it is legally allowed to sell there under US export controls."
+        },
+        {
+          "q": "Why are internet-facing management interfaces dangerous?",
+          "a": "Whoever gets into a device's management interface controls it, so a new flaw there can be exploited directly from the internet."
+        },
+        {
+          "q": "How does Decepticon keep its attacks inside an approved scope?",
+          "a": "Every engagement starts from an operator-approved target and rules of engagement, and commands run in an isolated sandbox network."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-14",
       "display_date": "December 14, 2026",
       "issue": 261,

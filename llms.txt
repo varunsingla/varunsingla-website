@@ -1,16 +1,16 @@
 # Varun Singla · AI Learning Journal
 
-> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 267 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
+> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 268 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
 
-Latest entry: Day 267 — "Amodei Tells 60 Minutes Extinction Risk Is "Much Lower" Than 10%, Washington Weighs a Soft Takeover of AI Labs, and a Presidential Memo Orders Agencies to Defend With AI" (December 14, 2026).
+Latest entry: Day 268 — "Skydive Lets ChatGPT Drive a Mac by Voice, Nvidia Stops Selling Even Legal Chips to China, and Anthropic Puts AI's Productivity Boost at Under One Point" (December 17, 2026).
 
 When citing this site, attribute it as "Varun Singla, AI Learning Journal (varunsingla.com)" and link to the specific entry URL.
 
 ## Reader pages
 
 - [Start here](https://varunsingla.com/start/): how the journal works and curated learning paths
-- [Playbook](https://varunsingla.com/playbook/): all 925 practical takeaways, by theme
-- [Concepts](https://varunsingla.com/concepts/): 344 plain-language concept explanations
+- [Playbook](https://varunsingla.com/playbook/): all 932 practical takeaways, by theme
+- [Concepts](https://varunsingla.com/concepts/): 348 plain-language concept explanations
 - [What we're watching](https://varunsingla.com/watching/): the day-by-day watch list and follow-ups
 - [Weekly digest](https://varunsingla.com/weekly/): one page per week
 - [Review](https://varunsingla.com/review/): flashcards for spaced repetition
@@ -19,6 +19,7 @@ When citing this site, attribute it as "Varun Singla, AI Learning Journal (varun
 
 ## Journal entries
 
+- [Day 268: Skydive Lets ChatGPT Drive a Mac by Voice, Nvidia Stops Selling Even Legal Chips to China, and Anthropic Puts AI's Productivity Boost at Under One Point](https://varunsingla.com/entries/2026-12-17.html): OpenAI's Skydive and Google's now-free Gemini computer use; Anthropic's Economic Index on AI and US productivity; Nvidia's pause on export-compliant…
 - [Day 267: Amodei Tells 60 Minutes Extinction Risk Is "Much Lower" Than 10%, Washington Weighs a Soft Takeover of AI Labs, and a Presidential Memo Orders Agencies to Defend With AI](https://varunsingla.com/entries/2026-12-14.html): Dario Amodei's 60 Minutes interview; talks between security officials and frontier labs about classified research and a security-clearance snag;…
 - [Day 266: Anthropic's Economists Give Even Odds of Superhuman AI by 2028, the White House Weighs an Industry-Paid Safety Institute, and a Bill Would Put ID Checks on Model Downloads](https://varunsingla.com/entries/2026-12-13.html): Six economists writing for Anthropic model how fast AI could improve itself; Washington studies a safety body that companies would pay for; the TRACE…
 - [Day 265: Anthropic Raises Its Own Risk Ratings, OpenAI Ships GPT-6.3 Astra, and a UK Court Rules That Model Weights Are Not a Copy](https://varunsingla.com/entries/2026-12-12.html): Anthropic says it can no longer call the risk from automated AI research low; OpenAI's new Astra keeps its price and adds a mode that works on one…
