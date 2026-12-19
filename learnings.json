@@ -6,6 +6,104 @@
   },
   "learnings": [
     {
+      "date": "2026-12-19",
+      "display_date": "December 19, 2026",
+      "issue": 264,
+      "title": "Anthropic Offers $100 Million to Test Claude's Biology Hunches, Thinking Machines Lets Its Model Talk and Listen at Once, and Amazon and Microsoft Join the White House Safety Pact",
+      "subtitle": "Claude Conjectures, an open catalogue of AI-generated biology leads with grants for academic labs; Inkling Interaction, Thinking Machines' real-time voice-and-video model, in a free US preview; Amazon and Microsoft cleared to sign the voluntary frontier accord; Beijing says Trump offered Xi more chips; and Cinetic, the agent skill that turns code into launch films.",
+      "focus_intro": "Claude Conjectures, an open catalogue of AI-generated biology leads with grants for academic labs; Inkling Interaction, Thinking Machines' real-time voice-and-video model, in a free US preview; Amazon and Microsoft cleared to sign the voluntary frontier accord; Beijing says Trump offered Xi more chips; and Cinetic, the agent skill that turns code into launch films.",
+      "viral_app": {
+        "name": "Cinetic (Leonxlnx/cinetic): a coding-agent skill that directs cinematic launch films and motion graphics from code",
+        "description": "Cinetic was the second repository on GitHub's daily trending page on December 19, with 677 stars that day, about 4,100 in total and 279 forks, under an MIT licence. Its own description is \"cinematic launch films and motion design from code, directed by your coding agent.\" Version 3 ships as a skill called cinetic-studio that installs into Claude Code or Codex as a plugin, or with npx skills add. You give the agent a brief for a launch, a feature demo, a product update or an explainer, and the skill walks it through the decisions a motion designer would make: a launch direction and a timed script, lettering and motion with measured baselines, eight compositing effects, cutting to music, then a pace review, side-by-side playback and export checks. Films are built with Remotion, a React framework for video, and rendered with Python and FFmpeg, by default at 1920 by 1080 and 60 frames a second. The output is the film plus its source, so a change of one line, such as a colour name, re-renders the whole piece. Why it is taking off: every software launch now needs a short video, and agencies charge thousands for one; Cinetic turns that into something a developer can ask an agent for and then edit like code. It also rides the week's larger trend, with mattpocock/skills, openai/plugins, gemini-skills and superpowers all on the same trending page: know-how packaged as installable skills. One caution: the sound catalogue links to recordings under their own licences, so check rights before you publish a film commercially.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) Anthropic Bets $100 Million on Claude's Biology Ideas",
+          "paragraphs": [
+            "On December 17 Anthropic launched Claude Conjectures, an open catalogue of biology hypotheses that its models produced, together with up to $100 million in grants for outside scientists who test them, according to SiliconANGLE, pharmaphorum, Quartz, The Next Web and technology.org. Over roughly two months, Anthropic's molecular biology team ran thousands of Claude agents over public genome and protein data; one report puts the raw output at tens of thousands of candidate ideas, narrowed to several hundred for public review. Examples in coverage include a proposed genetic code read in eight-letter units rather than three, a chapter on naturally occurring gene editors and possible unrecognised olfactory receptors in sharks. One source says four ideas already have preliminary support from Anthropic's own lab, including a new family of RNA-guided DNA-cutting enzymes it calls FRIDGE. The grants are for academic and nonprofit researchers only. Each project receives $120,000 in cash, of which up to $20,000 may go to overhead, plus $100,000 in Claude credits; one grant is made per conjecture, there is no fixed deadline, and reviews start in early January. One report says funded teams must publish their results, null results included, within six months. Anthropic itself says some conjectures will turn out false and others may already be known, and commentators note that close to half of each award is API credit rather than money. Coverage also places the launch days after Anthropic's IPO roadshow put science at the centre of its pitch to investors.",
+            "The concept, explained simply: Science has two halves: coming up with a hypothesis and checking it. Language models are now cheap at the first half: they can read far more papers and sequences than any person and propose links nobody has looked for. The second half, the wet-lab experiment, is still slow and expensive, and that is where most ideas die. Anthropic's design admits this. It publishes the ideas openly, so that a conjecture someone already knows to be wrong can be crossed off quickly, and it pays others to run the experiments. Requiring null results matters because a failed test is information: without it, only the hits get reported and the model's real hit rate looks better than it is.",
+            "Why it matters: This is a test of whether AI can widen the funnel of science and not just speed up writing. The number to watch is the confirmation rate: if even a few per cent of the conjectures hold up in independent labs, generating hypotheses with agents becomes a standard research method. For any team using AI to produce ideas, whether drug targets, product features or sales leads, the same lesson applies: budget for verification, and track how many of the model's suggestions survive it."
+          ]
+        },
+        {
+          "title": "2) Thinking Machines' New Model Listens While It Talks",
+          "paragraphs": [
+            "Mira Murati's Thinking Machines Lab opened a limited preview of Inkling Interaction on December 17, according to Dataconomy, The AI Insider, TokenPost and Let's Data Science. It is a real-time model that takes voice, video and screen input. It listens while it speaks, decides from context when to come in, and can hand slower tasks to background agents while the conversation goes on. The free web demo is open to US users only, for up to six minutes a session and fifteen sessions a day; developers join a waitlist, with wider access promised in the coming months. Reports put the model at about 410 billion parameters, up from 276 billion in May, with one outlet giving 11.6 billion active at any moment. On the company's own figures it scores 86.9 on its speech-to-speech index against 86.6 for Google's Gemini 4 Live, but takes about 0.55 seconds to start speaking against 0.41 seconds for Gemini. The company also lists limits: the demo samples video once a second, so it can miss fast movement, and the model often waits for the user to stop talking before it starts a task. None of these numbers has been tested independently. The concept, explained simply: Most voice assistants are half-duplex, like a walkie-talkie: you speak, it waits for silence, then it answers, and if you interrupt it has to stop and start over. A full-duplex model handles both directions at the same time, as people do on a phone call, so it can hear \"no, the other one\" mid-sentence and change course. The parameter figures describe a mixture-of-experts design: the model holds 410 billion parameters in total, but for each piece of input a router sends the work to a few specialist sub-networks, so only about 11.6 billion do any computing. That is how a very large model can still answer quickly enough for live conversation. Latency, the delay before it starts to speak, is the number users actually feel. Why it matters: Real-time, interruptible agents are the interface for customer service, tutoring, field support and accessibility, and Inkling Interaction puts a new lab in a race so far led by Google and OpenAI (GPT-6.3 Astra, Day 259). For anyone building voice products, the takeaway is to measure turn-taking and time to first word, not only answer quality, and to plan which slow jobs the voice front end hands to a background agent."
+          ]
+        },
+        {
+          "title": "3) Amazon and Microsoft Join the White House Safety Pact",
+          "paragraphs": [
+            "President Trump said on December 16 that Amazon and Microsoft could sign the White House's voluntary frontier-AI safety accord, and CNBC reported on December 17 that both have joined; Unite.ai says they had been cleared but had not yet formally signed. The pact, the Joint Commitment on Frontier Responsibilities under the White House Accord on Super Intelligence, was first signed in September by Google, Anthropic, Meta, OpenAI, Nvidia and SpaceX. According to AI Weekly and the Seattle Times, signatories agree to monitor advanced models during training and deployment, run internal safety teams, use independent auditors and give a board committee oversight of frontier work. It creates no regulator and carries no fines, and critics call it toothless. Amazon said it will work with the other signatories through the Frontier Model Forum on industry safety standards; it is not clear whether the newcomers face the same deadlines as the first six. The concept, explained simply: There are three broad ways to make companies behave: law, which a regulator enforces with penalties; litigation, where courts decide after harm or risk is shown, as in the four-state suit (Day 263); and voluntary commitments, where firms promise publicly and rely on reputation, customers and future law to hold them to it. Voluntary pacts are quick to agree and flexible, but nothing happens if a signatory falls short. Their real strength depends on two things: whether outsiders can check compliance, which is why independent auditors are the key clause, and whether the promises later become the template for binding rules.",
+            "Why it matters: With the two biggest cloud providers on board, the accord now covers most of the companies that train frontier models and most of the infrastructure they run on, which makes it the closest thing the US has to a national safety baseline. For buyers, the auditor clause is practical: ask your vendors whether they signed, who audits them and whether you can see a summary of the findings."
+          ]
+        }
+      ],
+      "market_signal": "China's foreign ministry said on December 16 that President Trump told Xi Jinping, at a dinner after the G20 summit in Miami, that the United States is willing to export more computing chips to China, according to Forbes, PBS, ABC News and The Hill. Beijing's readout named no products and did not say whether that meant more sales of chips already allowed or looser rules on advanced AI chips. A White House official said there is \"no change to our chip or semiconductor export policy,\" and no US readout was released. Nvidia shares rose about 1.68% on the day, even though Nvidia itself has paused shipments of several compliant chips to China (Day 262) and four bipartisan senators are pressing Commerce to revoke its China licences. The reading: chip export policy is now being set by leaders' conversations as much as by written rules, so the China market for AI accelerators can open or shut within a week. Investors and buyers should price that volatility in rather than bet on either direction.",
+      "practical_takeaway": [
+        {
+          "title": "Budget for verification, not just generation.",
+          "body": "When you use AI to produce ideas, plan the testing step and track what share of its suggestions survive."
+        },
+        {
+          "title": "Record your null results.",
+          "body": "Keep a log of AI suggestions that failed so you can measure the model's real hit rate rather than remembering only the wins."
+        },
+        {
+          "title": "Point academic partners to Claude Conjectures.",
+          "body": "If you work with university or nonprofit labs, the grants offer $120,000 in cash plus credits per tested conjecture."
+        },
+        {
+          "title": "Measure turn-taking in voice agents.",
+          "body": "Test time to first word and how an agent handles interruptions, not only whether its answers are right."
+        },
+        {
+          "title": "Split live talk from slow work.",
+          "body": "Design voice products so the real-time model keeps talking while a background agent handles lookups and actions."
+        },
+        {
+          "title": "Ask vendors about the safety accord.",
+          "body": "Find out whether your model and cloud providers signed, who audits them and whether you can see the findings."
+        },
+        {
+          "title": "Plan for swings in China chip policy.",
+          "body": "Treat access to AI accelerators in or through China as something that can change within a week, and keep supply options open."
+        }
+      ],
+      "tomorrow_preview": "How many academic labs apply for Claude Conjectures grants once reviews begin in January, and whether any conjecture is confirmed independently. What We're Watching: When Thinking Machines opens Inkling Interaction to developers, and whether outside tests confirm its latency figures. What We're Watching: Whether Amazon and Microsoft formally sign the accord before its December 31 deadline, and which auditors the signatories name. What We're Watching: Whether the White House publishes its own readout of the Trump-Xi dinner or the Commerce Department changes any chip licence. What We're Watching: Whether the Rhode Island court sets a schedule for the states' preliminary-injunction motion.",
+      "sources": "github.com/trending and github.com/Leonxlnx/cinetic (read directly). Search summaries of: SiliconANGLE, pharmaphorum, Quartz, The Next Web, technology.org, i10X News and Yahoo Tech (Claude Conjectures); Dataconomy, The AI Insider, TokenPost, Let's Data Science and wpnews (Inkling Interaction); CNBC, the Seattle Times, Unite.ai and AI Weekly (the White House accord); Forbes, PBS NewsHour, ABC News, The Hill and Yahoo Finance (Trump-Xi chips).",
+      "recap": "Recent days covered industry-funded safety institutes, know-your-customer rules for model downloads, soft nationalization of AI labs, the see-act loop of computer-use agents (Skydive and Gemini for Mac), labour productivity and correlation versus causation (Anthropic's Economic Index), export thresholds and voluntary sales halts (Nvidia and China), strict liability, public nuisance and preliminary injunctions (the four-state AI suit), legal blacklists versus private no-sale lists (the Lutnick hearing), proactive agents with confirmation gates (Google's Gemini agent), plugins that package skills, MCP servers and hooks (openai/plugins), and high-bandwidth memory as the bottleneck of AI hardware (Micron). Today added hypothesis generation versus verification and the value of null results (Claude Conjectures), full-duplex voice models, mixture-of-experts active parameters and latency (Inkling Interaction), voluntary commitments versus law and litigation (the White House accord), leader-level chip diplomacy (the Trump-Xi dinner), and code-driven motion design as an agent skill (Cinetic).",
+      "themes": [
+        "Models & Frontier",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "What is Claude Conjectures?",
+          "a": "An open catalogue of biology hypotheses that Claude agents produced from public genome and protein data, with up to $100 million in grants for academic and nonprofit labs to test them."
+        },
+        {
+          "q": "Why does requiring null results matter?",
+          "a": "Without failed tests, only the hits get reported and the model's real rate of correct ideas looks better than it is."
+        },
+        {
+          "q": "What is the difference between a half-duplex and a full-duplex voice model?",
+          "a": "A half-duplex model waits for silence before answering; a full-duplex model listens and speaks at the same time, so it can be interrupted and adjust mid-sentence."
+        },
+        {
+          "q": "What do 410 billion total and 11.6 billion active parameters mean?",
+          "a": "In a mixture-of-experts model a router sends each input to a few specialist sub-networks, so only a small share of all the parameters does the computing for any one step."
+        },
+        {
+          "q": "What makes a voluntary safety pact enforceable in practice?",
+          "a": "Nothing legally; its strength depends on whether outsiders can check compliance, through independent audits, and whether its terms later become binding rules."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-18",
       "display_date": "December 18, 2026",
       "issue": 263,
