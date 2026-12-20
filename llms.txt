@@ -1,16 +1,16 @@
 # Varun Singla · AI Learning Journal
 
-> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 270 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
+> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 271 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
 
-Latest entry: Day 270 — "Anthropic Offers $100 Million to Test Claude's Biology Hunches, Thinking Machines Lets Its Model Talk and Listen at Once, and Amazon and Microsoft Join the White House Safety Pact" (December 19, 2026).
+Latest entry: Day 271 — "Google Gives Schools an AI Off Switch in a $1 Billion FTC Deal, Keeps Its New Cyber Model Behind a Vetting Gate, and Perplexity Lets Coders Swap Models Mid-Task" (December 20, 2026).
 
 When citing this site, attribute it as "Varun Singla, AI Learning Journal (varunsingla.com)" and link to the specific entry URL.
 
 ## Reader pages
 
 - [Start here](https://varunsingla.com/start/): how the journal works and curated learning paths
-- [Playbook](https://varunsingla.com/playbook/): all 946 practical takeaways, by theme
-- [Concepts](https://varunsingla.com/concepts/): 354 plain-language concept explanations
+- [Playbook](https://varunsingla.com/playbook/): all 954 practical takeaways, by theme
+- [Concepts](https://varunsingla.com/concepts/): 357 plain-language concept explanations
 - [What we're watching](https://varunsingla.com/watching/): the day-by-day watch list and follow-ups
 - [Weekly digest](https://varunsingla.com/weekly/): one page per week
 - [Review](https://varunsingla.com/review/): flashcards for spaced repetition
@@ -19,6 +19,7 @@ When citing this site, attribute it as "Varun Singla, AI Learning Journal (varun
 
 ## Journal entries
 
+- [Day 271: Google Gives Schools an AI Off Switch in a $1 Billion FTC Deal, Keeps Its New Cyber Model Behind a Vetting Gate, and Perplexity Lets Coders Swap Models Mid-Task](https://varunsingla.com/entries/2026-12-20.html): Google's record children's-privacy settlement and the EFF's call for an opt-out for everyone; Gemini Titanium, a cyber-defence model only vetted…
 - [Day 270: Anthropic Offers $100 Million to Test Claude's Biology Hunches, Thinking Machines Lets Its Model Talk and Listen at Once, and Amazon and Microsoft Join the White House Safety Pact](https://varunsingla.com/entries/2026-12-19.html): Claude Conjectures, an open catalogue of AI-generated biology leads with grants for academic labs; Inkling Interaction, Thinking Machines' real-time…
 - [Day 269: Four States Sue AI Labs to Halt High-Risk Models, Lutnick Defends His Nvidia Record Under Fire, and Google's Free Gemini Agent Starts Running Errands](https://varunsingla.com/entries/2026-12-18.html): Rhode Island, Kentucky, New Mexico and New Hampshire ask a federal court to pause frontier training; Howard Lutnick's combative Senate Banking…
 - [Day 268: Skydive Lets ChatGPT Drive a Mac by Voice, Nvidia Stops Selling Even Legal Chips to China, and Anthropic Puts AI's Productivity Boost at Under One Point](https://varunsingla.com/entries/2026-12-17.html): OpenAI's Skydive and Google's now-free Gemini computer use; Anthropic's Economic Index on AI and US productivity; Nvidia's pause on export-compliant…
