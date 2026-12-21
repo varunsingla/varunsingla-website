@@ -6,6 +6,107 @@
   },
   "learnings": [
     {
+      "date": "2026-12-21",
+      "display_date": "December 21, 2026",
+      "issue": 266,
+      "title": "Anthropic Will Stop Its Next Opus From Helping Build Rival Models, OpenAI's AI Writes Fast Code for a Chip It Had Never Seen, and Nvidia Makes Clouds Check Their Customers' Customers",
+      "subtitle": "Anthropic's block on pretraining research and its case about compute multipliers; OpenAI's models tune an Etched kernel to 97% of roofline in 28 hours; Nvidia's downstream vetting rules for neoclouds; Anthropic's $2 trillion close before today's Nasdaq-100 entry; and Rattle, Anthropic's open-source language that proves code correct down to the machine code.",
+      "focus_intro": "Anthropic's block on pretraining research and its case about compute multipliers; OpenAI's models tune an Etched kernel to 97% of roofline in 28 hours; Nvidia's downstream vetting rules for neoclouds; Anthropic's $2 trillion close before today's Nasdaq-100 entry; and Rattle, Anthropic's open-source language that proves code correct down to the machine code.",
+      "viral_app": {
+        "name": "Rattle (anthropics/rattle): Anthropic's open-source, Rust-like language in which every program can carry a proof that it is correct, checked down to the machine code",
+        "description": "Anthropic put Rattle on GitHub on December 17 as a research preview, and it had about 26,000 stars by December 21, making it one of the fastest-growing repositories of the month. It is a Rust-like language with dependent types: functions carry requires and ensures contracts, and the compiler turns them into proof obligations. The release has three parts: the Rattle compiler, AnTT (the proof assistant in which the contracts and proofs are written) and a formal model of x86 processors and Linux processes. The compiler's back ends are themselves verified, so the proof follows the program from its intermediate form down to the bytes Linux runs. The demos are a verified compiler for a small language, a verified zlib that the README says decompresses about 1.5 times as fast as libdeflate in a preliminary benchmark, a ray tracer proved from the physics down to floating point, nearly all of Lean's Mathlib translated into AnTT (over 230,000 theorems), and a formal x86 model that boots Linux and runs GCC, Python and Doom. It also ships two Agent Skills so a coding agent can write Rattle proofs. Why it is taking off: as models write more of the world's code, people want a way to trust it without reading every line, and Rattle shows proofs that scale to real, fast programs. The README is blunt about the limits: it is not maintained, not accepting contributions, not security audited, has known holes, and trusts its front end and its model of the machine, so it is a research preview, not a production tool.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) Anthropic Blocks Pretraining Research in Its Next Opus",
+          "paragraphs": [
+            "On December 18 Anthropic published \"Expanding our safeguards on AI research\", signed by co-founder and Responsible Scaling Officer Sam McCandlish. Starting with its next Opus model, Claude will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at every model size and for all users by default. The blocks are visible: in Anthropic's apps the blocked work falls back automatically to an earlier Claude model, and API developers can opt in to the same fallback. Most reinforcement-learning and kernel work is not blocked on the next Opus, though the post says future models may add blocks there too. Machine learning on things other than language models, such as fraud detection or recommendation systems, is not targeted. The post also explains something Anthropic disclosed only briefly with Claude Fable 5.2 in November: newer models are trained to know less about how to build language models, so that each release improves more slowly at LLM research. The stated goal of both measures is to keep released models from moving much beyond Claude Opus 5.5 in this area. Anthropic says the training change left Fable 5.2 at least as honest, and within noise on hallucination, general coding and ordinary machine-learning work. It also admits a mistake: in June a safeguard weakened answers without telling users, which it later changed to a visible fallback. Its own internal research models carry no such limits, and the company says it has delayed its next major pretraining run by at least six weeks to improve weight security and alignment, and is testing a 14-day wait before using a new frontier model on capabilities research. It says it would prefer a law that binds every frontier developer, with waiting periods of perhaps 60 to 90 days. The reaction was quick. The Next Web and Interesting Engineering report objections from researchers, with critics calling the exemption for Anthropic's own models anti-competitive; within a day a GitHub repository, the-shop/mitnc, published an \"MIT + NO CLAUDE\" licence that grants MIT-style rights to everyone except Anthropic, and it had about 13,000 stars by December 21.",
+            "The concept, explained simply: A model gets more capable in two ways: more chips, or better recipes for using them. Anthropic calls a better recipe a compute multiplier, an idea that lets you reach the same capability with less computing power. Multipliers compound: three ideas that each halve the chips needed divide the bill by eight. Chips are physical and made in a few factories, so governments can control where they go; an idea can leave in a paper, a leak or a job change and can never be recalled. Anthropic's argument is that a model which finds such ideas in hours would let anyone, including developers who skip safety work, build powerful models cheaply. Its answer is defence in depth: two independent layers, a training change that limits what the model knows and a classifier that blocks requests, so that if one fails the other still holds. The open question is who gets to decide which research is too dangerous to assist. Why it matters: This is the first time a frontier lab has said in plain terms that its public models will be deliberately weaker than its internal ones at one kind of work. If you do language-model research with Claude, expect some requests to fall back to an older model from the next Opus on, and plan around it. For everyone else it sets a precedent worth watching: capability limits by topic, disclosed in advance, and a public argument over whether the limits should bind the lab itself. It follows the debate over a pause on frontier training (Day 255) and Anthropic's own risk ratings (Day 259)."
+          ]
+        },
+        {
+          "title": "2) OpenAI's Models Write Fast Code for an Unseen Chip",
+          "paragraphs": [
+            "OpenAI said on December 18 that its models, working only from Etched's documentation, wrote a numerically accurate kernel for the gated multi-head latent attention in Moonshot's Kimi-K3 model and tuned it to 97% of roofline on Etched's chip in 28 hours, according to Interesting Engineering, MLQ.ai, StartupHub and Chip Dispatch. Coverage says the output matched a reference implementation with cosine similarity above 0.999 and that Etched's hardware was absent from the models' training data. Two further results are reported: Kimi-K3 prefill throughput per chip up 14.21% in 30 hours on code that was already optimised, and DeepSeek-V3.1 decoding up to 116% faster at a concurrency of 256. The caveats are in the same reports: 28 hours is elapsed time and the compute spent is not disclosed, 97% applies to one kernel, the kernels have not been released, and nobody outside has repeated the result. The concept, explained simply: A kernel is the small, heavily tuned piece of code that runs one operation, such as attention, on a specific chip. Every new chip needs its own kernels, and writing them has needed rare specialists and months of work, which is one reason Nvidia's software ecosystem has been so hard to compete with. Roofline is the ceiling for a kernel on a given chip: the work is limited either by how fast the chip can calculate or by how fast it can move data from memory, and the roofline is whichever limit is lower. Reaching 97% means almost nothing is left on the table. If models can write near-ceiling kernels from a manual, a new chip no longer has to wait years for software to catch up.",
+            "Why it matters: This is the same AI-builds-AI loop Anthropic describes in section 1, seen from the other side: Anthropic leaves most kernel work unblocked but trains its models to improve more slowly at it, while OpenAI presents the same skill as a selling point for chip makers. For anyone buying inference hardware, it weakens the argument that only Nvidia has the software; for chip start-ups like Etched, it could cut the time from first silicon to useful product. It builds on the high-bandwidth-memory bottleneck (Day 263) and Amazon splitting inference across two chips (Day 250)."
+          ]
+        },
+        {
+          "title": "3) Nvidia Makes AI Clouds Check Their Customers' Customers",
+          "paragraphs": [
+            "CNBC reported on December 18 that Nvidia has told AI cloud providers, often called neoclouds, to screen not only the companies that rent their computing power but the companies those customers serve, according to summaries by MLQ.ai, GazeWire and Chip Dispatch. The compliance documents CNBC reviewed ask providers to run continuous checks, keep verification records and hand them to Nvidia on request, and report known or suspected violations directly to Nvidia. The rules follow the Commerce Department's November 19 restrictions on Chinese remote access to advanced chips, and an earlier Nvidia requirement that non-US neoclouds use Fleet Intelligence, a tool that confirms where each chip is. Nvidia declined to comment. Analysts note the documents do not say how the records will be audited or what happens to a provider that misses a violation, and industry sources expect delays. The concept, explained simply: Export controls used to be about shipping: a chip either crossed a border or it did not. Cloud computing broke that model, because a company in a restricted country can rent a chip in a data centre somewhere else and never touch the hardware. Know-your-customer rules, borrowed from banking, ask the seller to check who the buyer is. Downstream checks go one step further and ask who the buyer's customers are, the way a bank must watch for money passed through a shell company. The weak point is the same in both: each extra link in the chain is harder to see. Why it matters: Compliance is moving down the supply chain, from chip maker to cloud to the cloud's customers. If you rent GPUs from a smaller provider, expect more questions about who your end users are and where they sit, and keep the answers on file. It continues the remote-access story from Nvidia's China halt (Day 262) and the know-your-customer debate over model downloads (Day 260)."
+          ]
+        }
+      ],
+      "market_signal": "Anthropic's shares rose 12.8% on December 18 to a record close of $155.07, according to Yahoo Finance and other market reports, taking its market value to about $2.07 trillion and making it only the eighth US-listed company to close a day above $2 trillion. It joins the Nasdaq-100 before the open today, December 21, under fast-entry rules Nasdaq adopted this year, so index funds tracking the Nasdaq-100 have to buy the shares. The rise came on the same day Anthropic said it would make its next model deliberately weaker at one kind of research and admitted some customers were already frustrated. The reading: investors are valuing the frontier labs on revenue growth and position, and are not yet marking them down for self-imposed safety limits. Watch the index-inclusion trading today and whether any large customer says publicly that it is moving research work elsewhere.",
+      "practical_takeaway": [
+        {
+          "title": "Map your LLM research work against the new blocks.",
+          "body": "If you use Claude for pretraining data, tokenizers, architectures, optimizers or scaling studies, list those workflows and decide where the fallback or another tool will handle them."
+        },
+        {
+          "title": "Show users when a safeguard changes an answer.",
+          "body": "Anthropic's June mistake shows that a silent downgrade costs trust; if your product filters or falls back, say so on screen."
+        },
+        {
+          "title": "Use two independent layers for your riskiest controls.",
+          "body": "Pair a limit built into the system with a check at the point of use, so one failure does not open the door."
+        },
+        {
+          "title": "Ask your chip vendors how kernels get written.",
+          "body": "When you evaluate non-Nvidia inference hardware, ask how quickly new models get optimised kernels and whether AI tools do the work."
+        },
+        {
+          "title": "Judge performance claims by the roofline.",
+          "body": "When a vendor quotes a speed-up, ask what percentage of the chip's ceiling it reaches and for which operation."
+        },
+        {
+          "title": "Keep records of who your GPU workloads serve.",
+          "body": "If you rent compute from a neocloud, expect downstream checks and have your end-customer list and locations ready."
+        },
+        {
+          "title": "Try contracts on one critical function.",
+          "body": "Write down what a key function requires and guarantees, even informally, before asking an agent to change it; tools like Rattle make it checkable."
+        },
+        {
+          "title": "Check the licence before you reuse trending code.",
+          "body": "New licences such as MITNC are not open source under the OSI definition, so read the terms before adding such code to a product."
+        }
+      ],
+      "tomorrow_preview": "Whether Anthropic names the release date of its next Opus and publishes how often the research blocks misfire. What We're Watching: Whether OpenAI or Etched releases the generated kernels or an outside group reproduces the 97% result. What We're Watching: Whether neocloud providers confirm Nvidia's downstream vetting rules and how they audit them. What We're Watching: How Anthropic's shares trade on their first day in the Nasdaq-100. What We're Watching: Whether Amazon and Microsoft formally sign the White House safety accord before its December 31 deadline.",
+      "sources": "anthropic.com/news/expanding-safeguards-ai-research, github.com/anthropics/rattle and github.com/the-shop/mitnc (read directly). Search summaries of: The Next Web, Interesting Engineering and DEV Community (Anthropic's research block); Interesting Engineering, MLQ.ai, StartupHub, Chip Dispatch and The420 (OpenAI and Etched); CNBC via MLQ.ai, GazeWire, Chip Dispatch and Sulat (Nvidia neocloud rules); Yahoo Finance, Business Today and market reports (Anthropic shares); Crypto Briefing, OfficeChai and XiaoHu.AI (Rattle).",
+      "recap": "Recent days covered know-your-customer rules for model downloads, the see-act loop of computer-use agents, export thresholds and voluntary sales halts (Nvidia and China), strict liability and preliminary injunctions (the four-state AI suit), plugins that package skills and hooks, high-bandwidth memory as the bottleneck of AI hardware, hypothesis generation versus verification (Claude Conjectures), full-duplex voice models, voluntary commitments versus law (the White House accord), opt-in versus opt-out defaults (Google's FTC settlement), dual-use capabilities and gated releases (Gemini Titanium), the model-versus-harness split (Perplexity for Engineering) and local-first meeting notes (anarlog). Today added compute multipliers, defence in depth and released-versus-internal capability limits (Anthropic's pretraining block), kernels and the roofline model (OpenAI and Etched), downstream know-your-customer checks in export control (Nvidia's neocloud rules), index inclusion and forced buying (Anthropic's Nasdaq-100 entry), and formal verification with dependent types down to machine code (Rattle).",
+      "themes": [
+        "Models & Frontier",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "What will Anthropic's next Opus block, and what happens when a request is blocked?",
+          "a": "Work on LLM pretraining data, tokenizers, architectures, optimizers and scaling; the block is visible and the work falls back to an earlier Claude model in Anthropic's apps, with an opt-in fallback for API developers."
+        },
+        {
+          "q": "What is a compute multiplier, and why is it harder to control than a chip?",
+          "a": "An algorithmic improvement that reaches the same capability with less computing power; it is an idea that can spread through papers, leaks or job changes and cannot be recalled, unlike chips made in a few factories."
+        },
+        {
+          "q": "What does 97% of roofline mean?",
+          "a": "The kernel runs at 97% of the ceiling set by the chip's compute speed or memory bandwidth, whichever limits that operation."
+        },
+        {
+          "q": "What are downstream checks in Nvidia's new rules for neoclouds?",
+          "a": "Cloud providers must vet not only their direct customers but the companies those customers serve, keep records and report suspected export violations to Nvidia."
+        },
+        {
+          "q": "What does Rattle verify, and what does it still trust?",
+          "a": "Contracts on programs, proved down to the x86 bytes through verified back ends; it still trusts its front end, its proof checker and its model of the processor and Linux."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-20",
       "display_date": "December 20, 2026",
       "issue": 265,
