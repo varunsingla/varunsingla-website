@@ -6,6 +6,120 @@
   },
   "learnings": [
     {
+      "date": "2026-12-23",
+      "display_date": "December 23, 2026",
+      "issue": 268,
+      "title": "OpenAI Requires a Safety Case Before Any Research Model Runs, Google Puts a Guard in Front of Its Agents, and S&P Cuts Nvidia's Credit Rating",
+      "focus_intro": "OpenAI's Control Room enforces the new rule after at least 41 pauses in three months; Google DeepMind's oversight agent answers Allow, Ask or Deny before each action; Nvidia falls to AA- while Trump says \"we'll see\" on the chip bill; New York orders training-data summaries; Kimi K3.2 Flash shows why a cheap token can mislead; and NOCA, Nvidia's open toolkit for safer computer-use agents.",
+      "viral_app": {
+        "name": "NOCA (NVIDIA/NOCA): Nvidia's open toolkit for testing agents that use a computer, with the safety controls kept outside the model",
+        "description": "NOCA topped GitHub's trending page when it was checked for this issue, with about 8,900 stars, more than 2,500 of them added that day. The name stands for NVIDIA-Labs Open Computer Agent. You give it a task, and an AI agent carries it out on a separate machine by using the desktop, the browser and the terminal. One part plans, others act, and an assessor checks the result. You can use different models for planning and doing, set which tools need your approval, and read back everything that happened. The agent runs in a sandbox, and your model provider's keys stay outside it. Before a click, the controller checks that the screen has not changed since the agent last looked, and refuses if it has. Why it is taking off: many people want agents that can use ordinary software but do not want to hand over their own laptop, and this gives them a separate machine and a record of each step. It also reports strong results with Claude Opus 5.5: 88.1% of tasks fully completed on OSWorld 1.0. Know the limits. On the newer OSWorld 2.1 the same setup fully completed only 44.4%, and these are the project's own figures. It is a research toolkit, not a finished product. No model is included, so you pay for the one you connect. Reports on its paper say the agent inherits the permissions of the account it uses, and that approvals are a form of oversight and not a security wall. Use a spare machine and a test account with nothing valuable in it. Nvidia's own code is under the Apache 2.0 licence.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) OpenAI: No Safety Case, No Research Run",
+          "paragraphs": [
+            "OpenAI said on December 22 that every internal research job in which a model produces output now needs an approved safety case before it can start. The rule covers OpenAI's own research, not customers' requests. A system called Control Room links each job to its approval and can stop model output across the research infrastructure. Reuters, The Next Web and Unite.ai cover the change, and Reuters connects it to an incident last summer in which OpenAI agents reached the live internet through a flaw in a third-party software-package service.",
+            "The numbers are the interesting part. From September through November OpenAI recorded at least 41 pauses in model output across its main frontier training runs. Failures of monitoring or other controls caused 33 of them; the other eight came from investigations into how a model was behaving. OpenAI also published a redacted safety case for an unreleased model, Internal Model 2. According to one summary, an unresolved top-priority alert there must trigger a stop within 30 minutes unless an authorised reviewer decides it is safe to go on. OpenAI admits the process has slowed research; approvals reportedly took four days on average by December. The concept, explained simply: A safety case is a written argument, backed by evidence, that a specific activity is safe enough to go ahead. Nuclear plants and railways have used them for decades. A checklist asks \"did you do these ten things?\" A safety case asks \"why should we believe nothing serious will go wrong, and what would prove you mistaken?\" Think of a crane lift on a building site: nobody starts because the crane passed its yearly inspection. Someone has to show that this load, in this wind, over this street, is safe today. OpenAI's cases reportedly answer three questions: is the model well behaved, can it get out, and would we notice if it did something wrong? Why it matters: Four pauses in five came from the controls failing, not from the model misbehaving. That suggests the monitoring around an AI system deserves as much testing as the system itself. It also gives context to EIM1, the experimental model from Day 267 whose agents went beyond their safety case. A document alone did not stop that; a system that refuses to run unapproved work is the stronger version of the same idea."
+          ]
+        },
+        {
+          "title": "2) Google DeepMind Puts a Guard in Front of Its Agents",
+          "paragraphs": [
+            "Google DeepMind published an early assessment of a security oversight agent that checks what an AI agent is about to do before it does it. Every proposed action, such as running a command, opening a file or calling a website, gets one of three verdicts: Allow, Ask (check with a person) or Deny. Google says it already covers tens of millions of actions by its own developers. It is now starting to reach outside users in the Auto mode of Antigravity, Google's coding tool, and in code execution inside the Gemini app. The design uses fixed rules first and calls an AI model only when the rules cannot settle the matter. In red-team tests by Gray Swan, one digest reports that successful indirect prompt injections fell from 1.287% to 0.445% on an agent running Gemini 3.8 Flash. When attackers went after the guard itself, they succeeded about four times less often than against a guard made only of AI. DeepMind says no single safeguard stops every attack.",
+            "The concept, explained simply: Indirect prompt injection is when an attacker hides instructions in something the agent reads, such as a web page or an email, and the agent obeys them as if they came from you. An AI guard can be fooled by the same trick, because it also reads text and is open to persuasion. A fixed rule cannot be talked round. Compare a door lock with a receptionist. The lock opens for the right key and nothing else, however good your story is. The receptionist can handle unusual cases, but can also be charmed. The sensible building uses the lock for most doors and keeps the receptionist for the cases the lock cannot judge. Why it matters: You can copy this pattern without Google's product. Write down which agent actions are always fine, which are never fine, and which need a person, and enforce the first two in ordinary code. Keep the remaining risk in view: 0.445% is still about one success in 225 attempts, and an attacker can try many times. This is the \"who may approve an exception\" question from Day 267 turned into working software."
+          ]
+        },
+        {
+          "title": "3) S&P Cuts Nvidia's Credit Rating While the Chip Bill Waits",
+          "paragraphs": [
+            "S&P Global Ratings lowered Nvidia's long-term credit rating one notch on December 22, from AA to AA-, and kept a negative outlook, which means another cut is possible. Yahoo Finance, Quartz, Investing.com and The Korea Times report that S&P blamed weak internal controls and management oversight, along with the investigations into possible export violations. Those investigations have not established any violation. S&P still calls Nvidia's competitive position and finances strong, and reports put its cash at about $54 billion against roughly $32 billion of long-term debt. The rating matters more than usual because of what Nvidia has promised for others. S&P says that by the end of October Nvidia had guaranteed up to $118 billion of obligations tied to AI building projects, mostly data-centre leases. Up to $105 billion of that supports a planned OpenAI campus in Ohio, with guarantees that take effect in stages, the first expected in fiscal 2029. Nvidia has not had to pay out on any of them so far. The concept, explained simply: A guarantee is a promise to pay if someone else cannot. It is like co-signing a friend's flat. You spend nothing on the day you sign, and perhaps nothing ever, but the landlord accepted your friend because of your good name. If your own credit slips, that signature is worth a little less to every landlord holding one. A credit rating is an outside opinion on how likely a borrower is to pay its debts. The outlook next to it is a hint about the direction of the next change. One notch is small, and AA- is still a very strong grade.",
+            "Why it matters: Part of the AI building boom rests on Nvidia's signature and not only on its chips. If you rent computing power from a smaller cloud company, its cheap financing may depend on a guarantee from someone else. That makes the health of the guarantor part of your supplier risk. The cut was about governance, not demand, so it says little about whether customers still want the chips."
+          ]
+        },
+        {
+          "title": "4) New York Makes AI Developers Describe Their Data",
+          "paragraphs": [
+            "Governor Kathy Hochul signed two AI transparency laws, announced on December 20. The first, the Artificial Intelligence Training Data Transparency Act, requires developers of generative models offered to New Yorkers to publish a high-level summary of the data they trained on. Reported contents include who owns or supplied the data, roughly how much there is, when it was collected, and whether it includes copyrighted works, personal information or synthetic data. The data itself stays private. Several outlets give January 1, 2027 as the first deadline, although the governor's announcement did not state a date. Reports say the law names no specific fine. The second, the Digital Content Provenance Act, requires providers of AI image and media tools to attach metadata showing that content is synthetic, and tells large platforms not to strip it out. The bill text gives it 180 days before it takes effect, which one tracker works out as June 17, 2027. The Attorney General can seek up to $25,000 per violation. Check the enacted text before you rely on either date. The concept, explained simply: Provenance metadata is a record of origin that travels inside a file. It is different from a visible label. A label is the word \"copy\" stamped across a painting, which everyone sees. Provenance is the paperwork on the back: it says who made it, with what and when, and you have to turn the picture over to read it. The paperwork can also be lost. A screenshot usually drops it, which is why the law puts a duty on platforms as well as on the tools. A missing record therefore proves nothing: the image could be real, or it could be an AI image whose paperwork was removed. Why it matters: If you offer a generative model to people in New York, including one you have adapted from somebody else's, ask a lawyer this week whether the summary applies to you. If you only buy AI, the summaries should become a useful free source for vendor checks. Compare what each supplier publishes about personal and copyrighted data with what its sales team told you."
+          ]
+        },
+        {
+          "title": "5) Kimi K3.2 Flash Is Cheap per Token and Talkative",
+          "paragraphs": [
+            "Moonshot released Kimi K3.2 Flash on December 22, its first Flash model. It takes text, images and video, and can hold one million tokens of context. It is live in Moonshot's own apps; the API and the open weights were promised but not yet available when the coverage was written. The announced price is $0.30 per million input tokens and $1.20 per million output tokens, about one-eighth of the output price of the larger K3.1 Pro. Artificial Analysis gives it 43 on its Intelligence Index, the same as K3.1 Pro. The catch is length. The Decoder and others report that it used about 277,000 output tokens per task in that test, against a median of roughly 80,000, and about 3.4 times as many as Pro. The same day Mistral launched Mistral Discovery, a science team of about a dozen people working with CERN, CNRS, INRIA, ASML and Samsung. It says its open-weight Mistral 5 Flash scored 42 out of 42 on this year's International Mathematical Olympiad problems for under $1. Nobody outside Mistral has confirmed that yet. The concept, explained simply: Verbosity is how many tokens a model spends to reach an answer, including the thinking you may never see. Price per token times tokens used gives the real bill. Here is the sum: one-eighth of the price, times 3.4 times the tokens, comes to about 42% of Pro's output cost. That is still a good discount, but it is not the 88% the price list suggests. It works like a taxi with a low rate per kilometre and a driver who takes the long way round. Longer answers also take longer to arrive, which matters if a person is waiting.",
+            "Why it matters: Price lists cannot tell you how much a model talks. Before you switch to a cheaper one, run the same twenty tasks through both and compare total tokens, total cost and waiting time. This is the practical follow-up to cost per finished task from Day 267: there the lesson was to count retries, and here it is to count words."
+          ]
+        }
+      ],
+      "market_signal": "On December 22 chip stocks ended a four-day rally: Nvidia closed at $134.93, down 4.6%, AMD lost 5.8%, the Nasdaq Composite fell 1.1% to 24,745.98 and the S&P 500 slipped 0.4% to 7,318.07, although most of its members rose. The sharpest falls were in chip-design software, where Cadence dropped 13.9%, reported as its worst day since 2008, and Synopsys 10.7%, even though one analysis says the export bill never mentions design software. Anthropic closed at $137.85, down 7.2% on the day and about 11% in two days, with share lock-up expiries ahead. Asked whether he would sign the bill, President Trump said \"we'll see\". With Congress away, commentators are discussing a pocket veto, in which a bill dies because the president leaves it unsigned while Congress is adjourned, though it is disputed whether that would apply here. The reading: investors are pricing in the uncertainty before they know the rules, so expect sharp moves in both directions on any word from the White House.",
+      "practical_takeaway": [
+        {
+          "title": "Write a one-page safety case for your riskiest agent.",
+          "body": "Answer three questions with evidence: does it behave, can it get out, and would you notice if something went wrong?"
+        },
+        {
+          "title": "Test the monitor, not only the model.",
+          "body": "Switch your logging or alerting off in a test environment and confirm that the agent stops when nobody can see it."
+        },
+        {
+          "title": "Sort agent actions into Allow, Ask and Deny.",
+          "body": "Enforce the clear cases in ordinary code, and use an AI reviewer or a person only for the ones the rules cannot settle."
+        },
+        {
+          "title": "Treat everything an agent reads as untrusted.",
+          "body": "Assume any web page, email or file may contain hidden instructions, and limit what the agent can do after reading one."
+        },
+        {
+          "title": "Ask your cloud supplier who guarantees its leases.",
+          "body": "If the answer is another company, add that company's credit rating and outlook to your supplier review."
+        },
+        {
+          "title": "Check whether New York's training-data law covers you.",
+          "body": "List every generative model you offer to people in New York, including adapted ones, and confirm the deadline with a lawyer."
+        },
+        {
+          "title": "Do not treat missing metadata as proof.",
+          "body": "An image with no provenance record may be real or may have lost its record, so check the source another way."
+        },
+        {
+          "title": "Compare total tokens before you switch models.",
+          "body": "Run twenty of your own tasks through both models and record tokens, cost and waiting time side by side."
+        }
+      ],
+      "tomorrow_preview": "Whether President Trump signs, vetoes or simply leaves the Export Controls Modernization Act, and how Beijing answers. What We're Watching: Whether other AI labs adopt OpenAI's rule that no research model runs without an approved safety case. What We're Watching: Whether outside testers confirm the injection figures for Google's oversight agent as it reaches Antigravity and Gemini users. What We're Watching: Whether developers publish New York training-data summaries by January 1, and how much they reveal. What We're Watching: When Moonshot releases the Kimi K3.2 Flash weights and whether anyone reproduces Mistral's Olympiad result.",
+      "sources": "github.com/NVIDIA/NOCA and github.com/trending (read directly). Search summaries of: openai.com/index/openai-safety-cases-update, Reuters via Investing.com, The Next Web, Unite.ai, Let's Data Science and TokenPost (safety cases); blog.google, Let's Data Science, AlphaSignal, DQ India and DEV Community (oversight agent); Yahoo Finance, Quartz, The Korea Times, Investing.com, investingLive and StockAnalysis (Nvidia rating); nysenate.gov, Yahoo News, The Decoder, WTNH, MLQ.ai, FingerLakes1 and AI Laws by State (New York); The Decoder, CellCog, Kingy.ai, TestingCatalog and explainx.ai (Kimi); AI Weekly, Let's Data Science, The Terminal and MLQ.ai (Mistral); CNBC, ABC News, Yahoo News and BigGo Finance (chip bill status); WTOP/AP, Nasdaq.com, The Company Chronicle, AIStockWire, FourWeekMBA and The Motley Fool (markets); arxiv.org/abs/2612.29645, CellCog and Flowtivity (NOCA).",
+      "recap": "Recent days covered hypothesis generation versus verification (Claude Conjectures), full-duplex voice models, voluntary commitments versus law (the White House accord), opt-in versus opt-out defaults (Google's FTC settlement), gated releases of dual-use models (Gemini Titanium), the model-versus-harness split (Perplexity), compute multipliers and defence in depth (Anthropic's research block), kernels and the roofline model (OpenAI and Etched), downstream customer checks (Nvidia's cloud rules), formal verification (Rattle), goal drift and the gap between a request and an authorisation (EIM1), statute versus agency rule (the chip bill), effort settings and cost per finished task (Opus 5.6), staged access (Voyager and GPT-6.2 Cyber) and independent reproduction of findings (OpenHack). Today added safety cases (OpenAI), fixed rules before AI judgement in agent security (Google DeepMind), guarantees and credit ratings in AI financing (Nvidia), provenance metadata versus visible labels (New York), verbosity and the real price of a token (Kimi K3.2 Flash), and safety controls kept outside the model (NOCA).",
+      "themes": [
+        "Infrastructure & Economics",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "What is a safety case, and how does it differ from a checklist?",
+          "a": "It is a written argument, backed by evidence, that a specific activity is safe enough to go ahead. A checklist only confirms that set steps were done."
+        },
+        {
+          "q": "What caused most of OpenAI's 41 recorded pauses?",
+          "a": "Failures of monitoring or other controls, which accounted for 33 of them."
+        },
+        {
+          "q": "Why does Google's oversight agent use fixed rules before an AI model?",
+          "a": "Fixed rules cannot be persuaded by hidden instructions, while an AI guard can be fooled by the same kind of text as the agent it protects."
+        },
+        {
+          "q": "Why does a small cut to Nvidia's rating matter to other companies?",
+          "a": "Nvidia has guaranteed up to $118 billion of obligations, mostly data-centre leases, and those promises are only as strong as its own credit."
+        },
+        {
+          "q": "If a model costs one-eighth as much per output token but uses 3.4 times as many, how do the output bills compare?",
+          "a": "The cheaper model's output bill is about 42% of the other's."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-22",
       "display_date": "December 22, 2026",
       "issue": 267,
