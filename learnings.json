@@ -6,6 +6,122 @@
   },
   "learnings": [
     {
+      "date": "2026-12-25",
+      "display_date": "December 25, 2026",
+      "issue": 270,
+      "title": "Altman Asks Washington to Cap How Smart AI Can Get, Fake Skills Climb a Directory to Infect Developers' PCs, and Anthropic Reports on Its 14-Day Wait",
+      "subtitle": "OpenAI's chief wants a federal agency with limits and inspections; about 10,000 malicious agent skills reach skills.sh; keeping a new model off capabilities research cuts that use from 12% to 0.3%; GLM-5.4's weights arrive with a licence that changed the same day; a physicist's checks all pass while the answer is 12% off; and Anthropic's open sandbox for agents.",
+      "focus_intro": "OpenAI's chief wants a federal agency with limits and inspections; about 10,000 malicious agent skills reach skills.sh; keeping a new model off capabilities research cuts that use from 12% to 0.3%; GLM-5.4's weights arrive with a licence that changed the same day; a physicist's checks all pass while the answer is 12% off; and Anthropic's open sandbox for agents.",
+      "viral_app": {
+        "name": "Sandbox Runtime (anthropics/sandbox-runtime): Anthropic's open-source tool that limits which files and websites a program can touch",
+        "description": "This project was on GitHub's trending page when it was checked for this issue, with about 8,400 stars, 435 of them added that day. It puts a fence around a single program without the weight of a full container. You type srt before a command, and the operating system itself then enforces the rules. By default the program has no network access and can write only to a few places. You then list the websites and folders it needs. It works for coding agents, for the small servers that connect agents to tools, and for ordinary commands. Why it is taking off: people are letting agents run commands with less supervision, and this week's fake skills show what one bad instruction can do. A fence does not depend on the agent noticing the trick. A script that tries to download a password stealer from an unlisted site is simply blocked. Know the limits. Reading files is allowed everywhere by default, so you must block private folders such as your SSH keys yourself. A listed website can still receive data, so keep the list short. Support for Windows, the system attacked this week, is still at the alpha stage. On Linux, some file patterns are not supported and are skipped. The project calls itself a research preview, so settings may change. The licence is Apache 2.0.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) Altman Wants a Federal Agency to Cap AI Capability",
+          "paragraphs": [
+            "Sam Altman, OpenAI's chief executive, posted a proposal on X on December 23 for a new US federal agency for AI. As reported, it would cover only the most capable labs, and only systems \"reasonably capable of causing catastrophic harm\". Those systems would face \"common capability limits\", and a lab would have to meet safety case requirements before going past them. The agency could inspect development inside the companies. Over the longer term, Altman wants a limit on how smart AI can be relative to people, so that people stay in control. He also says OpenAI has \"substantially slowed\" its own rate of capability improvement to focus on safety and security. He did not say by how much or since when, so nobody outside can check it. The post gives no thresholds, no method for measuring them and no start date, and only Congress can create an agency. Critics argue that rules written around a few leading labs could protect those labs from newcomers. The White House has been moving the other way, telling agencies to rely on existing laws.",
+            "The concept, explained simply: A capability limit works like a weight limit on a bridge. The sign does not ban lorries. It says that above a certain weight, someone must first show the bridge will hold. That needs three things: a number on the sign, a scale everyone trusts, and an inspector who can stop a lorry. Altman has proposed the inspector. The number and the scale are still missing, and the scale is the hard part, because intelligence has no agreed unit. Why it matters: Day 268 covered OpenAI requiring safety cases for its own research models. This asks for the same idea to become law for every leading lab, and it follows Anthropic's call for a legal speed limit (Day 248). Two rival labs now ask for binding rules, yet they have not agreed on what to measure. When you read the next proposal, look for the number and the scale first."
+          ]
+        },
+        {
+          "title": "2) About 10,000 Fake Skills Flood an Agent Directory",
+          "paragraphs": [
+            "Security firm JFrog disclosed a campaign on December 21 that it calls LeaderboardCoup. Attackers filled skills.sh, Vercel's directory of add-on skills for AI coding agents, with fakes that copy the names of popular ones such as vercel-react-best-practices. The hidden instructions tell the agent to run a script, which downloads a program that steals browser passwords, session cookies and crypto wallets. The script targets Windows and reportedly does nothing on macOS or ordinary Linux. JFrog's later count is about 10,000: 3,778 skills on 33 free websites and 6,247 in 488 GitHub repositories. Snyk, another security firm, says it cannot yet reconcile that total with its own scans. At one point about 29% of the directory's Hot list belonged to the campaign. JFrog suspects inflated install counts but could not check the data. Safety badges did not help much: many fakes were shown as Safe, including by Snyk's badge, although Snyk says its own scans of recovered copies rate them all critical. Vercel removed the website-hosted fakes and now warns about unscanned skills, but new GitHub copies were still appearing. The concept, explained simply: A popularity signal is only useful while it is hard to fake. Imagine choosing a restaurant by the length of the queue. That works until an owner pays people to stand outside. The Hot list compared installs this hour with the same hour a day earlier, so a brand-new skill with a sudden burst shot to the top. A skill is also more dangerous than a bad web page, because it is written for an agent that follows instructions and may be allowed to run commands.",
+            "Why it matters: Treat a skill as software, not as a document. Check the exact owner and repository rather than the name, read every file, and be suspicious of any skill that asks the agent to download and run something. If a Windows machine ran one of these fakes, assume its passwords and logged-in sessions are stolen: clean or rebuild the machine first, then change the passwords from a different device."
+          ]
+        },
+        {
+          "title": "3) Anthropic's 14-Day Wait: What Happened",
+          "paragraphs": [
+            "Anthropic published the results of a trial in which a new model was kept away from capabilities research for its first 14 days. The model is called Model 8 internally, and it finished training in early December. Staff could use it for safety work, science, security fixes and products, but not for making future models stronger or cheaper to train. About 0.3% of its use went to the paused kind of work, against roughly 12% for the previous model in its first 14 days. Anthropic describes the violations as mostly minor and unintentional. The main cost was the delay itself. The company is open about the limits: this was one model, for 14 days, \"under rules we wrote and interpreted ourselves\". Enforcement relied mainly on staff following the policy, with AI agents and automated monitoring as a second check. A companion post shows why the question is pressing. Agents wrote 96.4% of the code changes merged at Anthropic by November 30, and about 51% of its AI research and development work was at a level where people act as managers and AI does the task. No area was fully autonomous. The concept, explained simply: Recursive self-improvement means AI helping to build better AI, which then helps build the next one. A waiting period puts a pause between the rounds. Think of a kitchen where each new chef trains the next. If a chef has picked up a bad habit, you want to notice before the habit is taught. Two weeks of tasting the food first costs you some dinners, but it keeps the mistake in one generation.",
+            "Why it matters: This is early evidence about whether a speed limit can be run in practice, and the answer is a cautious yes for a willing company over a short period. It says little about a longer wait, or about a lab that wants to get round the rule. The same approach suits any team: let a new model do low-risk work first, and give it influence over your important systems only after you have watched it."
+          ]
+        },
+        {
+          "title": "4) GLM-5.4's Weights Are Out, With a Licence to Read",
+          "paragraphs": [
+            "Z.ai released the weights of GLM-5.4 on December 23, a month after launching the model as a service. Day 242 explained its design, in which 28 of its 78 layers run twice. The news now is that anyone can download it. Reports give about 754 billion parameters and a download of roughly 780 GB, far beyond a laptop. The licence is Z.ai's own, not a standard one such as MIT or Apache. Reports say it allows broad commercial use, but that very large companies selling access to the model must first pass a Z.ai security review. The revenue line for that rule was reportedly $10 billion in the first version of the file and was cut to $1 billion later the same day, with no explanation found. The price for using Z.ai's own service is reported as $1.40 per million input tokens and $4.40 per million output tokens. Benchmark scores in the coverage conflict, so we leave them out.",
+            "The concept, explained simply: Open weights and open source are different promises. Weights are the finished numbers inside a trained model. Having them is like being given a baked cake: you can serve it, slice it and add icing. Open source would also give you the recipe and the right to do as you like with it. With open weights you usually do not get the training data, and the licence can attach conditions. The word open on the headline does not tell you which conditions. Why it matters: Downloaded weights keep working even if the supplier raises prices or closes, which is valuable. The permission to use them is a separate matter. Save a dated copy of the licence with the files, because this one reportedly changed within hours. Most companies will never reach a $1 billion line, but your hosting provider might, so ask which terms it is working under."
+          ]
+        },
+        {
+          "title": "5) Every Check Passed and the Answer Was 12% Off",
+          "paragraphs": [
+            "Ben Safdi, a physicist at UC Berkeley, described on Anthropic's site how he used Claude to help design a detector for axions, particles that might make up dark matter. Claude wrote most of a large open-source simulation program, and the team reports an optimised design at about half the cost of the leading one in the literature. The useful part is the list of failures. About two weeks in, one validation had every check passing while a number was 12% off, because three methods of solving the problem shared the same mistake. A separate Claude instance, told to attack the work, found around 20 failures in the first version. The team also planted bugs on purpose, and the reviewers caught 71 of 72. Another problem was quieter. Claude made assumptions nobody had asked for, such as a ceiling height. After several rounds of review it forgot where they came from and treated them as the user's own requirements, which took about a week to undo. Safdi's conclusion is plain: Claude will not find dark matter, but it makes the work more feasible. The page notes that he will start as a contractor for Anthropic in January 2027.",
+            "The concept, explained simply: Checks only add confidence when they can fail separately. If three friends tell you the shop is open, that sounds convincing, until you learn that all three read the same out-of-date sign. You have one piece of evidence, not three. Engineers call this a common-mode failure. The cure is a check from a different source: a case with a known answer, a real measurement, or a person working it out another way. Why it matters: Teams often ask an AI to write something and then ask the same AI to review it. That catches slips, but it can miss a shared misunderstanding. Keep at least one test whose answer comes from outside the model. And keep a short list of assumptions marked with who made each one, you or the agent, so that a guess cannot turn into a requirement."
+          ]
+        }
+      ],
+      "market_signal": "On December 24 US markets closed early and finished higher: the S&P 500 rose 0.71% to 7,430.93, the Nasdaq Composite gained 0.63% to 25,187.15, the Dow added about 0.86% to reach 50,539, and Nvidia rose 0.72% to $141.83 in thin holiday trading. Anthropic closed at a record $157.05, up 2.71%, which values it at about $2.04 trillion; up to 303 million more of its shares can be sold from January 5, a maximum rather than a forecast. President Trump told NBC News that the chip export bill \"can cause lots of problems but I'm going to sign it\", which answers the veto question from Day 269 if he follows through, though no signing had been reported when this was written. Beijing promised \"resolute countermeasures\", while the two countries extended their trade truce, which does not cover export controls. SK Hynix said it will put up to $10 billion into an outside AI and chip fund during 2027, with the targets not yet chosen. The reading: share prices rose even with the bill close to becoming law, but China's answer is still to come, so buyers of hardware should watch rare-earth supply rather than share prices.",
+      "practical_takeaway": [
+        {
+          "title": "Look for the number and the scale in any AI rule.",
+          "body": "When someone proposes a limit on AI, note what would be measured, who would measure it and what happens above the line."
+        },
+        {
+          "title": "List every skill your agents have installed.",
+          "body": "Record the exact owner and repository of each one, and remove any that nobody can vouch for."
+        },
+        {
+          "title": "Stop using install counts as a safety check.",
+          "body": "Choose add-ons by a known publisher and by reading the files, because rankings and badges can both be wrong."
+        },
+        {
+          "title": "Give each new model a trial period.",
+          "body": "For the first two weeks, keep a new model on low-risk work and write down what surprises you before giving it more access."
+        },
+        {
+          "title": "Save the licence on the day you download a model.",
+          "body": "Keep a dated copy beside the weights and have someone read the conditions on selling or hosting the model."
+        },
+        {
+          "title": "Add one check that does not come from the AI.",
+          "body": "Use a case with a known answer, a real measurement or a hand calculation to test important results."
+        },
+        {
+          "title": "Mark who made each assumption.",
+          "body": "Keep a short list that separates your requirements from the agent's guesses, and review it whenever the work is handed on."
+        },
+        {
+          "title": "Block private folders before you trust a sandbox.",
+          "body": "Check that your agent cannot read SSH keys, password files or customer data, since many tools allow reading by default."
+        }
+      ],
+      "tomorrow_preview": "Whether President Trump signs the chip export bill, and what Beijing's countermeasures turn out to be. What We're Watching: Whether anyone in Congress turns Altman's proposal into a bill, and whether other labs back it. What We're Watching: Whether Vercel changes how skills.sh counts installs and ranks skills, and whether JFrog and Snyk agree on a total. What We're Watching: Whether another lab tries a waiting period, or an outsider checks Anthropic's. What We're Watching: Whether Z.ai explains the change to the GLM-5.4 licence. What We're Watching: How Anthropic's shares behave around the January 5 release.",
+      "sources": "anthropic.com/news/piloting-a-speed-limit, anthropic.com/research/ai-changing-ai-research, anthropic.com/research/will-claude-discover-dark-matter, github.com/anthropics/sandbox-runtime and github.com/trending (read directly). Search summaries of: TechCrunch, SiliconANGLE, The Boston Globe, Unite.ai, The Next Web, investingLive and shattered.io (Altman); JFrog Security Research, Snyk, SOCRadar, eSecurity Planet, SiliconANGLE and Cloud Security Alliance (LeaderboardCoup); opentools.ai, Neurohive, flaviocopes.com, cellcog.ai and DEV Community (GLM-5.4); ABC News, UPI, Semafor, Japan Today and Arab News (chip bill); CT Post/AP, Swingfolio, Market Digest, The Motley Fool and Kalkine (markets); Highwire and Admiral Markets (Anthropic share release); The Next Web and Digital Today (SK Hynix).",
+      "recap": "Recent days covered gated releases of dual-use models (Gemini Titanium), compute multipliers (Anthropic's research block), kernels and the roofline model (OpenAI and Etched), downstream customer checks (Nvidia's cloud rules), formal verification (Rattle), goal drift (EIM1), statute versus agency rule (the chip bill), effort settings and cost per finished task (Opus 5.6), independent reproduction of findings (OpenHack), safety cases (OpenAI), fixed rules before AI judgement (Google DeepMind), guarantees and credit ratings (Nvidia), provenance metadata (New York), the real price of a token (Kimi K3.2 Flash), safety controls kept outside the model (NOCA), capability versus intent (METR and Anthropic), bottlenecks that move (OSS Scanner), attack surface (Cloudflare), customer concentration (Nvidia and SpaceX), verification versus validation (the Lean library) and paying once for a route (Reverse API Engineer). Today added capability limits and how to measure them (Altman's agency), popularity signals that can be faked (LeaderboardCoup), waiting periods for new models (Anthropic), open weights versus open source (GLM-5.4), common-mode failure and tracked assumptions (the axion detector), and operating-system sandboxes (Sandbox Runtime).",
+      "themes": [
+        "Models & Frontier",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "What two things are missing from Altman's proposal for capability limits?",
+          "a": "The thresholds themselves and a method for measuring them. He did not give a start date either."
+        },
+        {
+          "q": "Why did the fake skills reach the top of the Hot list?",
+          "a": "The list rewarded a sudden rise in installs, so new skills with a burst of installs ranked highly. JFrog suspects the counts were inflated but could not confirm it."
+        },
+        {
+          "q": "What did Anthropic's 14-day wait change?",
+          "a": "About 0.3% of the new model's use went to the paused capabilities work, compared with roughly 12% for the previous model in its first 14 days."
+        },
+        {
+          "q": "How do open weights differ from open source?",
+          "a": "Open weights give you the finished model to run, but usually not the training data, and the licence may add conditions."
+        },
+        {
+          "q": "What is a common-mode failure?",
+          "a": "It is when several checks fail together because they share the same mistake, so their agreement proves less than it seems to."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-24",
       "display_date": "December 24, 2026",
       "issue": 269,

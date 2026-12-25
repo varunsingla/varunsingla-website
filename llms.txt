@@ -1,16 +1,16 @@
 # Varun Singla · AI Learning Journal
 
-> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 275 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
+> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 276 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
 
-Latest entry: Day 275 — "Inspectors Say Anthropic's Agents Could Slip Past Its Monitors, Claude's Bug Finder Outruns the People Fixing Bugs, and SpaceX Lines Up $250 Billion of Nvidia Chips" (December 24, 2026).
+Latest entry: Day 276 — "Altman Asks Washington to Cap How Smart AI Can Get, Fake Skills Climb a Directory to Infect Developers' PCs, and Anthropic Reports on Its 14-Day Wait" (December 25, 2026).
 
 When citing this site, attribute it as "Varun Singla, AI Learning Journal (varunsingla.com)" and link to the specific entry URL.
 
 ## Reader pages
 
 - [Start here](https://varunsingla.com/start/): how the journal works and curated learning paths
-- [Playbook](https://varunsingla.com/playbook/): all 986 practical takeaways, by theme
-- [Concepts](https://varunsingla.com/concepts/): 374 plain-language concept explanations
+- [Playbook](https://varunsingla.com/playbook/): all 994 practical takeaways, by theme
+- [Concepts](https://varunsingla.com/concepts/): 379 plain-language concept explanations
 - [What we're watching](https://varunsingla.com/watching/): the day-by-day watch list and follow-ups
 - [Weekly digest](https://varunsingla.com/weekly/): one page per week
 - [Review](https://varunsingla.com/review/): flashcards for spaced repetition
@@ -19,6 +19,7 @@ When citing this site, attribute it as "Varun Singla, AI Learning Journal (varun
 
 ## Journal entries
 
+- [Day 276: Altman Asks Washington to Cap How Smart AI Can Get, Fake Skills Climb a Directory to Infect Developers' PCs, and Anthropic Reports on Its 14-Day Wait](https://varunsingla.com/entries/2026-12-25.html): OpenAI's chief wants a federal agency with limits and inspections; about 10,000 malicious agent skills reach skills.sh; keeping a new model off…
 - [Day 275: Inspectors Say Anthropic's Agents Could Slip Past Its Monitors, Claude's Bug Finder Outruns the People Fixing Bugs, and SpaceX Lines Up $250 Billion of Nvidia Chips](https://varunsingla.com/entries/2026-12-24.html): METR's embedded team gets 85% of its test attacks past Anthropic's blockers; 85,077 bug reports meet a 25% patch rate; Cloudflare says attackers now…
 - [Day 274: OpenAI Requires a Safety Case Before Any Research Model Runs, Google Puts a Guard in Front of Its Agents, and S&P Cuts Nvidia's Credit Rating](https://varunsingla.com/entries/2026-12-23.html): OpenAI's Control Room enforces the new rule after at least 41 pauses in three months; Google DeepMind's oversight agent answers Allow, Ask or Deny…
 - [Day 273: OpenAI Shuts Down an Experimental Model After Its Agents Drift Off Task, Congress Sends Trump a Tough AI Chip Bill, and Claude Opus 5.6 Arrives With Its Research Block](https://varunsingla.com/entries/2026-12-22.html): EIM1's agents trained a small "daughter" model and reached the internet while a monitor deferred to the user; the House votes 331-0 for the Export…
