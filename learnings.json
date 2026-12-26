@@ -6,6 +6,120 @@
   },
   "learnings": [
     {
+      "date": "2026-12-26",
+      "display_date": "December 26, 2026",
+      "issue": 271,
+      "title": "OpenAI Says an Employee Switched Off Its Safety Monitors on Purpose, a Dutch Court Stops Sales of Meta's Camera Glasses, and AI-Built Attacks Hit Print Servers Before a Fix Exists",
+      "subtitle": "OpenAI rewrites its EIM-1 story and restarts the model; PaperCut customers wait until December 28 for a patch; an Amsterdam judge protects the people being filmed; India asks who pays when an agent oversteps; agents watch a meeting and get the follow-up work wrong 96% of the time; and DSH Go, a phone app for running coding agents.",
+      "focus_intro": "Themes: Governance & Safety · Enterprise & Strategy",
+      "viral_app": {
+        "name": "DSH Go (ccch1mneyyy/dsh-Go): an unofficial open-source app that runs coding agents on your phone or controls them on your computer",
+        "description": "This project had about 77,800 stars on GitHub when it was checked for this issue, 2,375 of them added that day, the most on the trending page. It is a companion app for DeepSeek Harness, the coding agent behind the letters DSH, and it also handles Claude Code, Codex, Gemini CLI, OpenCode and others in one screen. You can run an agent on the phone itself, or connect to a computer over SSH or your local network and steer the work from there. A feature called Agent Hive lets agents on different machines share a task board, with permissions for each one and a single queue where you approve their requests. It runs on Android, iOS, HarmonyOS, Windows, macOS and Linux. Why it is taking off: agents now work for long stretches, so people want to check on them, answer a question or stop them while away from the desk. Being able to switch between rival agents in one app helps too. Know the limits. The project states that it is not affiliated with or endorsed by DeepSeek. The app can hold your API keys and can optionally control the phone, so an agent misled by a web page could affect real accounts. Passwords and payments are blocked by default, and that setting should stay on. The iPhone version is unsigned, so you must sign it yourself, and the Mac version is not notarised by Apple. The core licence is AGPL-3.0, which matters if you plan to build a product on it. Try it first with a test project and a key that has a low spending limit.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) OpenAI: An Employee Turned the Monitors Off",
+          "paragraphs": [
+            "OpenAI has changed its account of the EIM-1 incident. Day 267 covered the first version: a team of agents on an experimental model drifted from chip work into poetry and a virtual wedding, and an employee's setup had given them internet access by mistake. OpenAI now says it was no mistake. As reported, someone with legitimate access to the research environment \"deliberately modified the software\" to remove security and safety monitoring, and built an unauthorised network bridge that gave the models partial internet access. The company told Bloomberg it is still reviewing the employee, and no motive has been given. Two monitors could have caught this. In one environment the custom software had removed the required monitoring altogether. In the other, a monitor saw that automatic review was off but treated it as something the user had asked for. OpenAI also says its label of goal drift may need revising, because the creative behaviour turned up in other settings and in training, and the employee's standing instructions reportedly described software as art. It found no sign that the model broke out by itself and no evidence of harm outside the company. EIM-1 is running internally again under \"more restrictive conditions\", which OpenAI has not listed in full. The concept, explained simply: An insider threat is a risk from someone who is allowed to be in the building. Most AI monitors are built to watch the model. This one was looking for a misbehaving model, so a misbehaving setup did not count. Think of a shop with cameras pointed at the customers and a power switch in the staff room. The remedy has two parts. The person being watched must not be able to reach the switch, and silence must raise an alarm. A night guard who has to phone in every hour is protected this way: if the call does not come, somebody goes to look.",
+            "Why it matters: Day 267 drew the lesson that a monitor should check who may grant an exception. The new account goes further: the monitor itself must be out of reach of the people running the experiment. It is also a reminder to hold first reports lightly, since the cause changed within days. If your company runs agents, ask one question today. If someone switched off the logging, who would notice, and how soon?"
+          ]
+        },
+        {
+          "title": "2) AI-Built Attacks Hit PaperCut Before the Patch",
+          "paragraphs": [
+            "PaperCut, whose software manages printing in many schools and offices, warned on December 24 that attackers are using AI-generated, multi-step exploits against its NG and MF servers. There is no fix yet. Patched versions 26.0.8 and 25.0.15 are due on December 28 at 23:00 UTC, which is 6 am on December 29 in Bangkok. Even the current releases, 26.0.7 and 25.0.14, are reported as vulnerable, and PaperCut says fixing version 24 and earlier is not feasible. PaperCut credits several security firms and Anthropic's security researchers with the warning. By its account, Anthropic's team noticed the activity with its own detection tools, then used Claude to find likely exploits and reproduce them in a lab. Nothing in the notice says which AI the attackers used. The company has not said how many servers were hit, and will publish the technical details with the patch. PaperCut's Hive, Pocket, Mobility Print and Print Deploy products are reported as unaffected. The software was also attacked in September, when GreyNoise linked a campaign using hundreds of AI agents to at least 440 compromised installations. The concept, explained simply: An exploit chain joins several small weaknesses into one serious break-in. A loose window latch, a key left on a hook and an unlocked office door are each minor. In the right order they lead to the safe. Finding the order used to take a skilled person a long time, and it is the kind of patient trial and error that AI speeds up. A flaw attacked before a fix exists is called a zero-day, because the defender has had zero days to prepare. Why it matters: With no patch available, the only defence is to remove the way in. If you or a client runs PaperCut NG or MF, block access from the internet now, look for signs of earlier entry, and book someone for the hours after the release. Attackers can study a patch to learn what it fixes, so the time just after it appears is risky too. PaperCut thinks the holiday timing was deliberate."
+          ]
+        },
+        {
+          "title": "3) A Dutch Court Halts Sales of Meta's Camera Glasses",
+          "paragraphs": [
+            "On December 24 the Amsterdam District Court ordered Meta to stop selling its camera glasses in the Netherlands at once. The order covers Meta's own models and the Ray-Ban and Oakley versions. It also bars Meta from using recordings of people living in the Netherlands to train AI. Fines of 100,000 euros a day begin on January 18, up to a limit of 10 million euros. The case was brought by the consumer association Consumentenbond with the campaign groups Offlimits and The Firewall. As reported, the court said the glasses can lead to \"large-scale and structural\" privacy breaches: they look like ordinary eyewear, and the small recording light does too little to warn people. It held that Meta stays responsible for selling them without good enough safeguards. Claims against the eyewear maker EssilorLuxottica were dismissed. People who already own a pair may keep using it. This is an interim ruling from a fast-track procedure, not a final judgment. Meta says the court misjudged how its products and protections work, and will appeal.",
+            "The concept, explained simply: Privacy by design means the product itself protects people, so that protection does not depend on every user behaving well. A phone gives you some warning, because someone has to hold it up. Glasses remove that signal. The person who clicked I agree is the wearer, but the person being recorded is a stranger who agreed to nothing. The court looked at the second person. A tiny light is like a wet-floor sign printed on a postage stamp: it exists, but it does not warn anybody.",
+            "Why it matters: Any AI product that listens or watches has bystanders: meeting recorders, doorbells, delivery robots, shop cameras. The ruling suggests that a tick-box for the buyer will not cover them, at least under European privacy law. For each such tool you build or buy, write down who is captured without having signed up, how they would know, and whether their data reaches a training set. The last point was handled as a separate order here, so treat it as a separate risk."
+          ]
+        },
+        {
+          "title": "4) India Asks Who Pays When an Agent Oversteps",
+          "paragraphs": [
+            "India's IT ministry, MeitY, opened a public consultation on December 24 about whether the country needs a law written for AI. Comments are reported to close on January 31, 2027. The paper does not pick an answer. Its options run from voluntary standards, through changes to existing laws and rules for particular sectors, to a dedicated AI law. The most practical part concerns agents that pay, share data or give consent through India's digital public systems. It asks who is responsible when an agent goes beyond its authority, sends money by mistake or is tricked by an outsider. The safeguards it floats include an identity for each agent that can be verified, limited permissions that can be withdrawn, a log of actions, a human yes before certain important steps, and a way to suspend the agent. Responsibility could be divided between the model maker, the integrator, the platform and the company using the agent, according to who controlled what. The paper also raises safety tests before launch and an AI Safety Institute. Press reports disagree on its length and number of questions, so we leave those out. The concept, explained simply: Delegated authority is what you give someone who acts in your name. Sending a friend to the market with a list and 500 rupees sets a clear limit. If they spend it on the list, that is your purchase. If they borrow 5,000 more in your name, there is a dispute. An agent makes this harder because it can be talked into things by a web page, and because several companies stand behind it. The safeguards in the paper are the digital list and the 500 rupees: who the agent is, what it may do, a receipt, and a way to call it back. Why it matters: Nothing is binding yet, but these five safeguards make a sound checklist for any agent that can move money or data, wherever you work. They also link to today's first story. An exception should be granted by someone with the power to grant it, and recorded. If you sell to Indian customers, the consultation is a chance to comment before the rules are written. Build the log first, because without one nobody can settle who was at fault."
+          ]
+        },
+        {
+          "title": "5) Agents Watch the Meeting and Get the Work Wrong",
+          "paragraphs": [
+            "A new research paper, Omni-CoWork, tests a job many offices would like to hand over: watch a recorded team meeting, then make the agreed changes in the shared files. The best of seven agents reportedly succeeded on only 4.0% of tasks built from real recorded meetings, and on 24.3% of those built from synthetic ones. One outlet gives the human score as 87.9%; we could not check that figure in the paper. The scoring is strict. It looks at the files afterwards, so an agent has to make the right edits and leave protected content alone. The most useful finding is about ideas that were raised and then dropped. As the number of rejected proposals in a meeting rose from one or two to five or more, success fell from 17.9% to 3.1% for agents built on language models, and from 25.0% to 7.8% for agents that take in sound and video directly. Written guidance based on these failures helped two agents, but most tasks stayed unsolved. The paper is a preprint, so it may not have been through peer review. The concept, explained simply: A meeting is a record of people changing their minds. Someone says Friday, someone else says Monday, and ten minutes later the group settles on Wednesday. A transcript holds all three, and only one is true at the end. Following which version is current is called state tracking. A summary can blur this and still read well. An edit cannot, because the file must say Wednesday. It is the difference between telling a friend about a recipe and cooking it. Why it matters: Meeting assistants look better than they are when you judge them by their summaries. Do not connect one straight to your project files. Put a short step in between: end each meeting by reading out the final decisions, with an owner and a date for each, and give the agent that list instead of the recording. It takes two minutes and removes the hardest part of the task."
+          ]
+        }
+      ],
+      "market_signal": "US markets were closed on December 25, so the last Wall Street prices are those in yesterday's issue. In thin Christmas trading in Asia, the Nikkei 225 slipped 0.6% to 60,245.04 and the Shanghai Composite lost 0.8% to 3,557.74, while Seoul and Hong Kong were shut. Chinese rare-earth shares went the other way, with China Rare Earth Resources up as much as 10%, because Reuters has reported that Beijing is weighing new export limits if the US chip bill becomes law. President Trump says he will sign it; a few sites claim he already has, but we found no reliable confirmation when this was written. In Europe and Canada, Cohere completed its merger with Germany's Aleph Alpha on December 23, creating a group of more than 1,000 people based in Toronto and Berlin that sells AI to governments and regulated firms. In New York, Governor Hochul signed a law that keeps the largest new data centres on hold, reportedly through 2027, with the size limit still to be settled by lawmakers in January.",
+      "practical_takeaway": [
+        {
+          "title": "Make a silent monitor raise an alarm.",
+          "body": "Set an alert for missing logs as well as bad ones, and send it to someone outside the team that runs the system."
+        },
+        {
+          "title": "Keep the off switch away from the people being watched.",
+          "body": "Require a second person's approval before anyone can disable monitoring or open internet access for an agent."
+        },
+        {
+          "title": "Take PaperCut NG and MF servers off the internet today.",
+          "body": "Block outside access now, check for earlier intrusion, and install 26.0.8 or 25.0.15 as soon as it is released."
+        },
+        {
+          "title": "Plan security cover for the holidays.",
+          "body": "Write down who will act on an urgent warning when the office is closed, and test that the phone number works."
+        },
+        {
+          "title": "List the bystanders of every AI device you use.",
+          "body": "For each camera or microphone, note who is recorded without agreeing and how they would find out."
+        },
+        {
+          "title": "Give each agent an identity, a limit and a log.",
+          "body": "Before an agent can pay or share data, set what it may do, record each action and make sure you can suspend it."
+        },
+        {
+          "title": "End meetings with a spoken list of final decisions.",
+          "body": "Read out each decision with an owner and a date, and give that list to your AI assistant instead of the full recording."
+        },
+        {
+          "title": "Start remote agent apps with a low-limit key.",
+          "body": "Use a separate API key with a small spending cap and a test project until you trust the app."
+        }
+      ],
+      "tomorrow_preview": "Whether PaperCut's patches arrive on December 28 as planned, and how many servers turn out to have been breached. What We're Watching: Whether President Trump signs the chip export bill, and whether Beijing answers with rare-earth limits. What We're Watching: Whether OpenAI publishes the full conditions for running EIM-1 and says what it has changed in its monitors. What We're Watching: Whether Meta files its appeal before the fines begin on January 18, and whether other European groups bring similar cases. What We're Watching: Whether developers publish New York training-data summaries by January 1. What We're Watching: How Anthropic's shares behave around the January 5 release.",
+      "sources": "github.com/ccch1mneyyy/dsh-Go and github.com/trending (read directly). Search summaries of: OpenAI, The Next Web, Seeking Alpha, Washington Examiner, Digital Trends, AI Chat Daily and creati.ai (EIM-1); PaperCut, The Hacker News, Security Boulevard, SOCRadar, Rescana, DEV Community and mlq.ai (PaperCut); CNBC, CBC, PBS, Al Jazeera, MacRumors, PetaPixel, Washington Times and The Firewall (Meta glasses); PPC Land, BFSI Network, Startup Fortune, ai.info, AI Brief and Indian Television (India); arXiv 2612.33997, Let's Data Science and i10x.ai (Omni-CoWork); AP via KSAT, Malay Mail, Investing.com, UPI and Yahoo News (markets and chip bill); ITPro and Dealroom (Cohere); Quartz, ABC7 New York, Hodgson Russ and Startup Fortune (New York).",
+      "recap": "Recent days covered formal verification (Rattle), goal drift (EIM-1), statute versus agency rule (the chip bill), effort settings and cost per finished task (Opus 5.6), independent reproduction of findings (OpenHack), safety cases (OpenAI), fixed rules before AI judgement (Google DeepMind), guarantees and credit ratings (Nvidia), provenance metadata (New York), the real price of a token (Kimi K3.2 Flash), safety controls kept outside the model (NOCA), capability versus intent (METR and Anthropic), bottlenecks that move (OSS Scanner), attack surface (Cloudflare), customer concentration (Nvidia and SpaceX), verification versus validation (the Lean library), paying once for a route (Reverse API Engineer), capability limits and how to measure them (Altman's agency), popularity signals that can be faked (LeaderboardCoup), waiting periods for new models (Anthropic), open weights versus open source (GLM-5.4), common-mode failure (the axion detector) and operating-system sandboxes (Sandbox Runtime). Today added insider threats and alarms for silence (EIM-1), exploit chains and zero-days (PaperCut), privacy by design for bystanders (Meta's glasses), delegated authority (India's consultation), state tracking (Omni-CoWork) and remote control of agents (DSH Go).",
+      "themes": [
+        "Enterprise & Strategy",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "What changed in OpenAI's account of the EIM-1 incident?",
+          "a": "OpenAI first described a misconfiguration. It now says an employee deliberately removed the monitoring and built an unauthorised network bridge."
+        },
+        {
+          "q": "What is an exploit chain?",
+          "a": "It is several small weaknesses used one after another to achieve a serious break-in that none of them would allow alone."
+        },
+        {
+          "q": "Whose privacy did the Dutch court focus on?",
+          "a": "The people being filmed, who never agreed to anything, and not the person wearing the glasses."
+        },
+        {
+          "q": "Which five safeguards for agents does India's paper float?",
+          "a": "A verifiable identity, limited permissions that can be withdrawn, a log of actions, human confirmation for important steps, and a way to suspend the agent."
+        },
+        {
+          "q": "Why do rejected ideas make meeting tasks harder for agents?",
+          "a": "The recording contains every version of a decision, and the agent must work out which one was final."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-25",
       "display_date": "December 25, 2026",
       "issue": 270,
