@@ -6,6 +6,126 @@
   },
   "learnings": [
     {
+      "date": "2026-12-28",
+      "display_date": "December 28, 2026",
+      "issue": 273,
+      "title": "Trump Lets the AI Chip Bill Become Law Unsigned, North Korean Hackers Used Four US Chatbots to Steal Crypto, and OpenAI Claims the Full Version of a $1 Million Maths Problem",
+      "subtitle": "A bill can become law without a signature, and this one should on January 1; recorded faces and a fake audio fix cost victims $400 million; OpenAI's new maths papers wait for outside checks; Microsoft explains what went wrong when agents rebuilt Photos; two hacked companies blame AI and show little proof; and Everything, one project that wants to replace all paid software.",
+      "focus_intro": "A bill can become law without a signature, and this one should on January 1; recorded faces and a fake audio fix cost victims $400 million; OpenAI's new maths papers wait for outside checks; Microsoft explains what went wrong when agents rebuilt Photos; two hacked companies blame AI and show little proof; and Everything, one project that wants to replace all paid software.",
+      "viral_app": {
+        "name": "Everything (HeyPuter/everything): one open-source project that wants to rebuild the world's paid software",
+        "description": "This project gained 1,529 stars on GitHub on the day we checked, for about 14,700 in total. Its goal is stated without modesty: rebuild the world's software and give it away. One code collection holds around 50 web apps, with alternatives to Excel, Word, Photoshop, AutoCAD, Slack, Zoom, Salesforce and QuickBooks, plus games such as chess and sudoku. Most have a \"Try it\" link that opens in the browser. The spreadsheet lets you start typing without an account, asks you to sign in when you save, and stores real Excel files. Why it is taking off: many people are tired of paying for a dozen subscriptions, and one page that lists a free answer to each is easy to share. It also fits the mood of the year, when AI has made software look cheap to copy. Know the limits. Reviewers say many apps are young and lack the depth of the products they imitate, and commenters on Hacker News were harsh, one of them calling it slop. The project does not say how complete each app is. The spreadsheet saves to the cloud of Puter, the company behind the project, and much of the other code calls the same service, so free does not mean independent. The licence needs care as well: the front page says MIT, which allows almost any use, unless an app states otherwise, and 15 of them, including the spreadsheet and the photo editor, name AGPL, which can require you to publish your changes. Try one app on a copy of a real file, check that it exports cleanly, and keep your paid tool until it does.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) Trump Will Let the Chip Bill Become Law Without Signing It",
+          "paragraphs": [
+            "President Trump said on Sunday, December 27, that he will not sign the Export Controls Modernization Act, but will let it become law anyway. On Thursday he had said he would sign it. In a Truth Social post he called the bill \"not necessary\" and said it \"does serious damage to our relationship with China\". The House passed it 331-0 and the Senate by unanimous consent. NBC reports that it reached him on December 21, so it becomes law on January 1 unless he changes his mind and vetoes it first. The act limits the government's freedom to approve sales of advanced AI chips to China, requires a way to show whether exported chips have been diverted, and extends licensing to chips rented through the cloud. China promised \"resolute countermeasures\" last week, and we found no official reply to Sunday's news. We also have a correction to Day 267. We wrote that the most restricted chips cannot be licensed to China. Lawyers who have read the final text say it sets a \"presumption of denial\", not the outright ban of earlier drafts.",
+            "The concept, explained simply: A US president has three choices when a bill arrives: sign it, veto it, or do nothing. If he does nothing for ten days, not counting Sundays, the bill becomes law, provided Congress has not adjourned in a way that stops him sending it back. It is like a contract that renews unless you cancel. The legal effect is the same as a signature, but he can tell Beijing that he never agreed. A presumption of denial also has a precise meaning. The answer to a licence request starts as no, and the applicant has to argue it up to yes. A ban has no yes at the end.",
+            "Why it matters: The rules harden whatever his tone, so plan for the text and not for the post. If you buy, host or rent advanced chips outside the United States, including in South-East Asia, ask your supplier now how it will show where the hardware is and who uses it. The chip-tracking rules have up to a year to be written, so many details are still open. The presumption of denial leaves a narrow door, and how often it opens will depend on the officials who apply it."
+          ]
+        },
+        {
+          "title": "2) North Korea's Face Thieves Used Four US Chatbots",
+          "paragraphs": [
+            "The Wall Street Journal reported on December 25 on records that hackers had left on their own servers. They belong to FaceStealer, a scheme the FBI ties to North Korea and to more than $400 million in stolen cryptocurrency. The paper counted over 1,400 victims. The trick starts with a stolen account. The hackers message that person's contacts and invite them to a video call. The victim sees a familiar face but hears nothing, is told there is an audio fault, and is sent a \"fix\" to paste into the computer. The fix is malware. It takes passwords and wallets, and it also records the victim's webcam, which provides the familiar face for the next call. The FBI is reported to hold more than 900 such recordings. According to the coverage, the group used ChatGPT, Gemini, Claude and Grok to pick targets, write code and sort stolen files. Some requests were refused, and the hackers tried again, in one case claiming to be a company's technology chief. OpenAI and Anthropic say they closed linked accounts earlier this year. The $400 million covers the whole scheme, and no report says how much of it the chatbots made possible.",
+            "The concept, explained simply: Seeing a face proves less than it used to, and here no deepfake was needed. A recording of the real person was enough. Think of a burglar who films you at your front door and then plays the film to your neighbour's doorbell camera. The face is real, but you are not there. What the hackers could not fake was a conversation, and the \"broken audio\" was there to hide that. Security people call the missing ingredient liveness: proof that the person is present and responding now.",
+            "Why it matters: The weak point was a helpful instruction to paste a command. No meeting app needs that to repair sound, so make it a flat rule for everyone, including experts, who were among the victims. If a call has a face and no voice, hang up and ring the person on a number you already have. The chatbot part has a lesson too. A refusal slows an attacker down, but a claimed job title should never be what unlocks the answer."
+          ]
+        },
+        {
+          "title": "3) OpenAI Claims the Full Birch and Swinnerton-Dyer Formula",
+          "paragraphs": [
+            "OpenAI has posted eight papers, dated December 25, which it says prove the strong form of the Birch and Swinnerton-Dyer conjecture. The work is credited to an internal AI model. It follows a claim around December 19 to have proved the basic form, which is one of the seven Millennium Prize Problems and carries $1 million. MIT's Andrew Sutherland reported that the computer-checkable proof files for the basic form passed when he ran them on isolated machines, on December 20 and again on December 24. We found no such outside check of the newer papers. Reports disagree on their length and exact scope. The prize body, the Clay Mathematics Institute, still lists the problem as unsolved, and its rules require a solution to stand up to at least two years of scrutiny. Separately, on December 27, Google DeepMind began adding limits that stop its Gemini Carbon and Neon models from helping to break widely used encryption. Anthropic and OpenAI already have similar limits. Google says some harmless requests will be refused by mistake.",
+            "The concept, explained simply: An elliptic curve is a type of equation, and mathematicians ask how many solutions it has in fractions. Some have a handful and some have endlessly many. Counting them directly is very hard. The conjecture says there is a shortcut: study the equation in many small, clock-like number systems, combine the results into one function, and that function tells you how rich the supply of solutions is. The basic form is like a thermometer that tells you the size of a fever. The strong form says that the exact reading also equals a specific formula built from other facts about the curve. Why it matters: Elliptic curves also protect websites and Bitcoin, so some headlines asked whether encryption is in danger. A proof of this conjecture does not hand anyone a way in. Encryption uses curves over finite number systems and relies on a different problem being hard. The better lesson is about checking. A passed computer check shows that the proof fits the statement typed into the computer. People still have to confirm that it is the right statement, and read the papers beside it. Until then, say \"claimed\" for the strong form."
+          ]
+        },
+        {
+          "title": "4) What Microsoft Learned When Agents Rebuilt Photos",
+          "paragraphs": [
+            "Microsoft says AI agents wrote most of the new front end of the Windows 11 Photos Gallery, which became the default on November 16 and now runs on hundreds of millions of PCs. Jeff Teper, the executive in charge, highlighted the work on December 23. It began at a hackathon in March, and the prototype reached 1,021 commits, or saved code changes, in about five weeks. The team kept the existing data layer. It started with Anthropic's Claude Code and moved to GitHub Copilot in May, with models from both Anthropic and OpenAI. The useful part is what went wrong. Agents kept bringing back bugs that had already been fixed. The team answered with about 30 reusable instruction files for agents, and a check before each change is submitted in which six specialist AI reviewers work side by side. A person still has to approve. A scrolling test runs through some 47,000 photos and counts the thumbnails that never load. Agents did not rewrite Windows, or even the whole app, and Microsoft has not said how much OneDrive or SharePoint code they write.",
+            "The concept, explained simply: A regression is a bug that comes back. A human developer who spent a bad weekend on a fault remembers it. An agent often starts each session with no memory of that weekend, so it can tidy away the odd-looking line that was the fix. Picture a hotel with a new handyman every morning. Each one is skilled, and each one removes the wedge under the wobbly table because it looks untidy. The cure is a note on the table and an inspection that checks it does not wobble. In software, the note is an instruction file and the inspection is an automated test.",
+            "Why it matters: Writing code became quick, and deciding whether it was right became the slow part. If you use agents for any repeated work, budget for the checking first. Each time something breaks, add one written rule and one test, so that the same fault cannot return unnoticed. Measure what a user would feel, such as blank pictures while scrolling. And treat a commit count as a sign of activity, because it says nothing about quality."
+          ]
+        },
+        {
+          "title": "5) Two Hacked Companies Blame AI and Show Little Proof",
+          "paragraphs": [
+            "HelloFresh, the meal-kit company, said on December 24 that intruders \"used AI powered methods\" to reach customer information across all its brands. Names, addresses, phone numbers, emails and order details may be exposed. The company says passwords and full payment details are not. It has not said how many people are affected, how the attackers got in, or what the AI did. Paribu, a Turkish crypto exchange, gave far more detail about a theft on December 22. Its preliminary report says a flaw in a security product from another company exposed an employee's GitHub session cookie. The attacker used that cookie to get past the protections on code changes, then took about $13.58 million in 39 withdrawals over roughly 12 minutes. Another 214 withdrawal records were blocked. Paribu says it will cover the loss from its own reserves. It suspects advanced AI because of the speed and precision, which is an inference, and it names no tool.",
+            "The concept, explained simply: A session cookie is the wristband you get after showing your ticket at a festival. Once it is on, nobody asks for the ticket again. That is convenient, and it means that someone who steals the wristband walks in without your password or your login code. Paribu's account shows a second idea as well. The door was opened by a tool bought to improve security. Every product you connect to your systems is another way in, including the protective ones.",
+            "Why it matters: \"AI did it\" can be true and still explain nothing. It can also make an ordinary failure sound unavoidable. When you read such a statement, ask what the way in was, which control failed, and what the evidence for AI is. In Paribu's account the way in was a known type of flaw and a stolen cookie, and both have known defences: short sessions, a fresh login for risky changes, and a second person to approve them. A limit on how much can leave in ten minutes helps whoever, or whatever, is attacking."
+          ]
+        }
+      ],
+      "market_signal": "US stock futures were slightly lower on Sunday evening: S&P 500 futures slipped about 0.15% and Nasdaq-100 futures about 0.3%. In early Monday trading in Asia, Japan's Nikkei was down 0.36% and South Korea's Kospi, which is heavy in memory-chip makers, was down 1.32%. Coverage links the mood to the chip bill. These are early readings and may have changed by the time you read this. The reaction is small for a law of this size, probably because investors had a week to expect it. What they do not know yet is China's reply: reports last week said Beijing was weighing tighter limits on rare earths, which chip and electronics makers need.",
+      "practical_takeaway": [
+        {
+          "title": "Ban pasted fixes.",
+          "body": "Tell your team that no meeting app ever needs a command pasted into the computer, and that anyone who asks for it is an attacker."
+        },
+        {
+          "title": "Call back when a face has no voice.",
+          "body": "End the video call and ring the person on a number you already had before the meeting."
+        },
+        {
+          "title": "Ask your chip or cloud supplier about January 1.",
+          "body": "Request a written answer on how it will prove where the hardware is and who is using it."
+        },
+        {
+          "title": "Write one rule and one test after every agent mistake.",
+          "body": "Put the rule in the agent's instruction file and the test in your automatic checks, so the same fault cannot return unnoticed."
+        },
+        {
+          "title": "Plan for checking before you plan for speed.",
+          "body": "Decide who reviews agent work and how long that takes before you promise a faster delivery date."
+        },
+        {
+          "title": "Shorten sessions on your most sensitive systems.",
+          "body": "Require a fresh login and a second approver for code changes, payments and permission changes."
+        },
+        {
+          "title": "Ask three questions about any \"AI-powered\" attack.",
+          "body": "Find out how the attacker got in, which control failed and what the evidence for AI is."
+        },
+        {
+          "title": "Say what was checked when you repeat a proof claim.",
+          "body": "Name who ran the check and which statement it covered, and use the word claimed until others confirm it."
+        }
+      ],
+      "tomorrow_preview": "Whether the chip bill becomes law on January 1 as expected, and what China does in reply. What We're Watching: Whether PaperCut's patches (versions 26.0.8 and 25.0.15) arrive on December 28 at 23:00 UTC, which is 6 am on December 29 in Bangkok. What We're Watching: Whether outside mathematicians run the checks on OpenAI's December 25 papers and agree on what they prove. What We're Watching: Whether HelloFresh says how many customers are affected and what the AI did. What We're Watching: Whether Paribu names the security product that exposed the cookie. What We're Watching: Whether Fang Wu publishes evidence for the claim that Claude cut protein data.",
+      "sources": "github.com/trending and the code of github.com/HeyPuter/everything (read directly). Search summaries of: CNBC, NBC News, ABC News, UPI, The Washington Post, Yahoo Finance and WBTV (Trump and the chip bill); Global Policy Watch, International Trade Insights, Lexology, Sigma Law Group and Wikipedia (contents of the act); The Next Web, To Vima, LB.ua, News1, Crypto Briefing and Yahoo News, mostly relaying The Wall Street Journal (FaceStealer); The Decoder, Scientific American, DataCamp, Data Phoenix, CASRAI, Slate.co.il and Nacionale (Birch and Swinnerton-Dyer); TestingCatalog, OfficeChai, MLQ.ai and Sulat (Gemini limits); Windows Latest, Superpower Daily, BigGo Finance, Windows Forum and IBTimes Australia, relaying Microsoft (Photos); Global News, Notebookcheck, ShiftDelete and Sulat (HelloFresh); ShiftDelete, COINOTAG, CryptoNews, CoinReporter and Bitbase (Paribu); It's FOSS, Hacker News and Pasquale Pillitteri (Everything); CNBC, Investing.com and Swissinfo/Bloomberg (markets); Rescana, Tech Insider and SecurityOnline (PaperCut).",
+      "recap": "Recent days covered guarantees and credit ratings (Nvidia), provenance metadata (New York), safety controls kept outside the model (NOCA), capability versus intent (METR and Anthropic), bottlenecks that move (OSS Scanner), attack surface (Cloudflare), customer concentration (Nvidia and SpaceX), verification versus validation (the Lean library), capability limits and how to measure them (Altman's agency), popularity signals that can be faked (LeaderboardCoup), waiting periods for new models (Anthropic), open weights versus open source (GLM-5.4), operating-system sandboxes (Sandbox Runtime), insider threats and alarms for silence (EIM-1), exploit chains and zero-days (PaperCut), privacy by design for bystanders (Meta's glasses), delegated authority (India's consultation), state tracking (Omni-CoWork), remote control of agents (DSH Go), silent failures (Claude and Proteo-R2), identity proofing versus authentication (ARTEX), promised income versus building money (SB Energy), how poll options shape answers (YouGov), training rights versus live access (Meta) and personal news filters (Horizon). Today added laws without a signature and the presumption of denial (the chip bill), liveness (FaceStealer), elliptic curves and what a computer-checked proof covers (OpenAI), regressions and agent memory (Microsoft Photos), session cookies and evidence for AI claims (Paribu and HelloFresh), and breadth versus depth in software (Everything).",
+      "themes": [
+        "Models & Frontier",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "How can a bill become US law without a signature?",
+          "a": "If the president neither signs nor vetoes it within ten days, not counting Sundays, it becomes law while Congress is able to receive a veto."
+        },
+        {
+          "q": "Why did FaceStealer callers pretend the audio was broken?",
+          "a": "They were playing a recording of a real person, so they could not hold a conversation, and the fake fault also gave them a reason to send malware."
+        },
+        {
+          "q": "What does a passed Lean check leave open?",
+          "a": "Whether the statement typed into the computer is the one mathematicians care about, and whether the written papers are correct."
+        },
+        {
+          "q": "Why do coding agents bring back old bugs?",
+          "a": "They often start without memory of earlier fixes, so they can remove a line whose purpose is not written down or tested."
+        },
+        {
+          "q": "Why is a stolen session cookie so useful to an attacker?",
+          "a": "It proves that a login already happened, so it can give access without the password or the login code."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-27",
       "display_date": "December 27, 2026",
       "issue": 272,
