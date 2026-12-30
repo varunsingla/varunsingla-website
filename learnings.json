@@ -6,6 +6,134 @@
   },
   "learnings": [
     {
+      "date": "2026-12-30",
+      "display_date": "December 30, 2026",
+      "issue": 275,
+      "title": "A Thief Copies Google's Gemini Code Over Christmas, Britain Tells People Not to Give AI Agents Their Bank Passwords, and Singapore Charges Megaspeed Over Nvidia Servers",
+      "focus_intro": "Google says code was taken and does not say whether the trained models went with it; one in eight Britons would let an agent invest without asking; 576 servers lead to a case about the proceeds of crime; an open voice-and-video model is said to run on an iPad; AI-written tests can lose to random ones; China's AI law stays unpublished; and Agent WeChat, a popular tool that may cost you your account.",
+      "viral_app": {
+        "name": "Agent WeChat (thisnick/agent-wechat): an unofficial WeChat app that lets AI agents read and send your messages",
+        "description": "This project gained 1,877 stars on GitHub on the day we checked, for about 5,200 in total. WeChat is the app that much of China uses for chat, calls and payments, and its owner Tencent keeps close control over which programs may connect to it. Agent WeChat is an independent replacement for the desktop app. It handles private chats, groups, files and voice and video calls, and it gives other programs a way in through typed commands, a web interface and a plugin for the OpenClaw agent. It speaks to WeChat's servers directly, so no robot is clicking on a screen. Why it is taking off: people want one assistant that can search old chats, summarise busy groups and draft replies, and for many Chinese users most of that material sits in WeChat. Now the serious warning. Users report that on December 27, within about five minutes, WeChat logged many of them out and blocked new computer logins for 72 hours. Some say they had only read messages or logged in once. About seven people describe this in one discussion on the project's page, and no developer had replied there when we looked. Users suspect that WeChat recognised the unofficial app itself, but Tencent has not confirmed that. The project's own page says WeChat may restrict accounts that use unofficial clients. The lesson is about dependence: a tool built on a service that has not agreed to it can stop working in one evening, and your account may go with it. Do not try it on an account that holds your money or your work contacts. The page offers a built-in simulator, so you can look around without any account. The code has the MIT licence, which covers the software and not your standing with WeChat.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) A Thief Copied Code for Two Gemini Models",
+          "paragraphs": [
+            "Google said on December 29 that an intruder copied code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, on December 24 and 25. Its parent company Alphabet reported the theft in a filing to the US stock market regulator. The filing says the intruder got into a separate cloud environment used for testing, through \"a vulnerability involving an employee credential\". Google has not explained what that means. It says it has blocked the access, and that it found no sign of an insider, of changes to the models, or of access to customer, user or training data. It also sees no sign that other models were reached. The filing speaks only of code. Several outlets point out that it never mentions the models' weights, and Google has not said whether they were taken. The Financial Times quotes a person familiar with the case who says that rebuilding either model from the code would be hard. Nobody has been named as the attacker.",
+            "The concept, explained simply: An AI model has two main parts. The code is the recipe and the kitchen layout: how the model is built and run. The weights are the billions of numbers that the model learned in training, at great cost. Somebody with only the code knows how the kitchen works, but still has to buy the ingredients and cook for months. Somebody with the weights and enough computers can serve the finished dish tonight. They can also try to remove the safety limits, because no company is standing between them and the model. That is why the missing word in the filing matters so much.",
+            "Why it matters: The intruder did not come through the main product. A test environment was enough. Day 269 covered Cloudflare's warning that attackers now go for test servers, and this is what it looks like at one of the best-defended companies in the world. Look at your own test systems this week. If they hold real code, real data or real keys, they need the same login rules and the same monitoring as the live system. If you use Gemini, Google's statement gives you no reason to change anything today, but watch for an answer about the weights."
+          ]
+        },
+        {
+          "title": "2) Britain: Do Not Give AI Agents Your Bank Password",
+          "paragraphs": [
+            "The Financial Conduct Authority, which regulates finance in the UK, told people on December 29 not to give banking passwords or login details to AI agents. It also published a survey of 667 adults, carried out in December. It found that 12% would let a personal agent invest an imaginary £100 without approving each trade. Of those, 8% wanted limits set in advance and 4% wanted no limits at all. About a third, 32%, expected no protection if the agent lost some of their money, and 18% did not know. The regulator's advice is to set spending and time limits in the app's own settings and not only by telling the agent in the chat. If an agent misbehaves, stop it, remove its access and call the bank. HSBC went further on December 16, when it said it does not permit outside AI agents to enter customers' accounts or make transactions there.",
+            "The concept, explained simply: A password is a master key. Whoever holds it can do everything you can do, and the bank cannot tell the two of you apart. Open banking, which the regulator recommends for sharing account data, works more like the valet key of a car. You approve the access at your own bank, the service receives a limited key of its own, and you can cancel that key without changing your password. The advice about limits follows the same logic. A limit in the settings is a lock. A limit typed into the chat is a request, and the agent may misread it or be tricked into ignoring it.",
+            "Why it matters: People already want agents to handle money, and the rules on who pays for a mistake are not settled. Until they are, assume that a loss caused by an agent holding your password may be yours. Use official connections where they exist. The payments company Wise, for example, offers one that reportedly lets an assistant read an account but not move money. If you are building an agent for customers, put the limits in ordinary code outside the model, and never ask for a password."
+          ]
+        },
+        {
+          "title": "3) Singapore Charges Megaspeed Over 576 Nvidia Servers",
+          "paragraphs": [
+            "Singapore charged the cloud company Megaspeed on December 28 with two offences over 576 servers containing Nvidia chips, worth about $161.8 million. Police say it conspired with a company called Aperia International to transfer the servers illegally to a third firm, Superphi. According to the police, Aperia had bought the servers by making false declarations to the suppliers. Reports say 512 of the machines came from Dell and 64 from Asustek. Five people and seven companies have now been charged in the wider investigation. Megaspeed denies wrongdoing, and the authorities have not said where the servers ended up. The United States put Megaspeed on its trade blacklist in November. Each charge can bring a fine of up to S$1 million or twice the value of the criminal proceeds, whichever is higher.",
+            "The concept, explained simply: This is not a case about breaking US export rules. The charges use Singapore's own law on the proceeds of crime. The idea is simple. If someone obtains goods by lying, those goods are treated like stolen money, and a person who knowingly helps to move them on commits a separate offence. Think of a car bought with forged papers. The forger is guilty, and so is the friend who knowingly arranges the resale. The prosecutor has to show the lie at the start and the knowledge of those who came later. There is no need to prove which country the car finally reached.",
+            "Why it matters: Washington's chip rules stop at its borders, but a false statement to a supplier can be a crime almost anywhere. That gives other countries a way to act without adopting American law. If you resell or rent out servers with restricted chips, treat the end-user declaration as a legal statement and not as paperwork: check who the buyer is, who will really use the machine, and where it will stand. Day 266 covered Nvidia asking its cloud partners to check their customers' customers, and this case shows why."
+          ]
+        },
+        {
+          "title": "4) An Open Model Talks, Listens and Watches on an iPad",
+          "paragraphs": [
+            "The Chinese group OpenBMB released the weights of MiniCPM-o 5.5 on December 29 under the permissive Apache 2.0 licence. The model takes in live sound and video while it speaks, so you can interrupt it, and it can call tools without ending the conversation. It has about 35 billion parameters, of which around 3 billion work on each piece of text. OpenBMB says it cut the memory needed from 42.4 to 7.58 GiB, enough to run on an iPad with an M4 chip. It also says the slowest decisions now take about 0.88 seconds, down from 2.28. On one conversation test it reports 86.4 against 80.1 for OpenAI's GPT-Live-1. On another, OmniInteract, it is behind ByteDance's Doubao model, 54.4 to 65.2. All of these are the maker's own figures. Reports also note that it did not say exactly which iPad setup was measured, and that the standard software starts in turn-by-turn mode, so live conversation has to be switched on.",
+            "The concept, explained simply: The 0.88 seconds is a P95 figure, short for 95th percentile. Take one hundred responses and line them up from fastest to slowest. The P95 is the time of number ninety-five, so only about five were slower. An average hides those bad moments. A bus that is usually on time but is half an hour late once a week has a good average and angry passengers. In a spoken conversation people remember the awkward silence and not the average, so P95 is the honest number to ask for.",
+            "Why it matters: Day 264 covered a similar listen-while-talking model from Thinking Machines that ran as an online service. This one can be downloaded, which means a shop assistant, a care device or a translation tool could work without sending sound and video to anyone else. Test it on your own device before you plan around it. Ask any voice supplier for the P95 time on named hardware, and measure it with real background noise."
+          ]
+        },
+        {
+          "title": "5) AI-Written Tests Can Lose to Random Ones",
+          "paragraphs": [
+            "A paper called Agent as a Bench, posted on December 25 by Fengshuo Liu and seven co-authors, asks what tests written by AI really add when we judge computer programs. An AI agent studied a few programs and wrote inputs meant to break them. Those inputs were then frozen and tried on programs the agent had not seen. On problems from the 2026 USA Computing Olympiad, the generated tests exposed errors in solutions that the contest had accepted. On a small budget the result was less flattering. With eight test files per problem, the AI's tests caught 15 of 24 programs known to be wrong in the first group, while tests picked at random caught 23. On an older and simpler set, HumanEval, the AI's tests did better: five of six against three for random. The authors say that lead came from a single task about dates. The samples are small and the paper has not been peer reviewed.",
+            "The concept, explained simply: The hidden trap has a name, overfitting. A teacher who writes an exam after reading three students' homework will catch the mistakes those three made. The fourth student makes a different mistake and passes. Tests designed around known failures have the same blind spot. Random tests are not clever, but they do not share the author's assumptions, so they stumble on things that nobody thought of. The fair way to judge a test is to try it on work that its author never saw, which is what freezing the tests achieves.",
+            "Why it matters: Many teams now let the same assistant write the code and the tests, and then count the tests. A high count proves little if every test shares one idea of what could go wrong. Keep the AI's tests, since they do find real errors, and add a batch of random or unusual inputs beside them. Then check the tests themselves: put a deliberate bug in the code and see whether anything fails."
+          ]
+        },
+        {
+          "title": "6) China's AI Law Is Being Debated, but Nobody Can Read It",
+          "paragraphs": [
+            "Yesterday's question was whether China would publish the draft of its first comprehensive AI law. As of the latest reports it has not. The 81 articles went to the Standing Committee of the National People's Congress on December 28, and the session is due to end on Thursday, December 31. The official summary promises special rules for \"key AI\" without saying what counts as key. NPC Observer, a site that follows China's legislature, reportedly expects the text on December 31 or in early January. The public would then normally have at least 30 days to comment. It expects the law to pass by the end of 2027.",
+            "The concept, explained simply: Chinese laws usually go through more than one reading. Think of building plans that come back to the planning office several times. The first visit shows the general shape. Neighbours then send in their objections, the drawings are changed, and only a later version is approved. A summary of the first drawing tells you that a house is coming. It does not tell you where the walls will be.",
+            "Why it matters: Be careful with any article or adviser who already explains what the law requires, because the text is not public. If you do business in China, prepare for the comment period: choose one person to read the draft on the day it appears, and agree now on the two or three points that matter most to you. For most companies the first will be the meaning of key AI."
+          ]
+        }
+      ],
+      "market_signal": "Technology shares led US markets lower on Tuesday. The S&P 500 closed at 7,393.40, down 0.3%, the Nasdaq Composite at 24,936.33, down 0.6%, and the Dow at 50,455.94, down 0.1%. Alphabet lost between 1.6% and 1.7% after it reported the Gemini theft. That is a small move for such a headline, which suggests that investors took some comfort from the statement that customers were not affected. Chip makers were weak as well, with Micron down about 4.5% in one report, as the export law comes closer. The bill is expected to become law on January 1 without the president's signature, and China has promised countermeasures without naming any.",
+      "practical_takeaway": [
+        {
+          "title": "Secure test systems like live ones.",
+          "body": "If a test environment holds real code, data or keys, give it the same login rules and monitoring as the real product."
+        },
+        {
+          "title": "Ask what exactly was taken.",
+          "body": "When a supplier reports a breach, ask separately about code, model weights, customer data and keys, and note what the answer leaves out."
+        },
+        {
+          "title": "Never give an AI agent your bank password.",
+          "body": "Use an official connection that you can cancel, and call your bank if an agent does something you did not expect."
+        },
+        {
+          "title": "Set limits in settings, not in the chat.",
+          "body": "A limit enforced by the app holds even when the agent misunderstands you."
+        },
+        {
+          "title": "Check the real end user of restricted hardware.",
+          "body": "Treat every end-user declaration as a legal statement, and record who will use the machine and where."
+        },
+        {
+          "title": "Ask for P95 and not the average.",
+          "body": "Request the time that 95 out of 100 responses beat, on hardware that the supplier names."
+        },
+        {
+          "title": "Mix random tests with AI-written ones.",
+          "body": "Then plant a bug on purpose and see whether any test notices."
+        },
+        {
+          "title": "Keep unofficial clients away from important accounts.",
+          "body": "If the service has not agreed to the tool, use a spare account or a simulator."
+        }
+      ],
+      "tomorrow_preview": "Whether Google says if the Gemini weights were taken, and who was behind the theft. What We're Watching: Whether China publishes the text of its draft AI law when the session ends on December 31. What We're Watching: Whether the US chip export law takes effect on January 1 as expected, and what China does in reply. What We're Watching: Whether Singapore says where the 576 servers went. What We're Watching: Whether Tencent or the developer of Agent WeChat explains the December 27 logouts. What We're Watching: Whether other banks follow HSBC in shutting out AI agents, or open an official door for them.",
+      "sources": "github.com/trending, github.com/thisnick/agent-wechat and its issue 1610, github.com/OpenBMB/MiniCPM-o and github.com/Adkid-Zephyr/agent-as-a-bench (read directly). Search summaries of: Alphabet's Form 8-K, CNBC, CyberScoop, The Next Web, Decrypt, ITdaily, Nacionale, ynetnews and Latin Times, some relaying the Financial Times (Gemini); the FCA's press release, HSBC's media release, Decrypt, FX News Group, IBTimes UK, FinanceX Magazine and AI Matter (agents and banks); NBC News, ABC News, ABC Australia, UPI, CBC, Euronews and Business Standard (Megaspeed); Hugging Face, ai.info, MLQ.ai, Chip Dispatch, explainx.ai and Geekiki (MiniCPM-o); arXiv 2612.41635 (Agent as a Bench); PPC Land, Lexology and TechTimes (China's draft law); AP via Yahoo Finance, IBTimes, Reuters via Investing.com, CNBC and ABC News (markets and the chip law).",
+      "recap": "Recent days covered exploit chains and zero-days (PaperCut), privacy by design for bystanders (Meta's glasses), delegated authority (India's consultation), state tracking (Omni-CoWork), silent failures (Claude and Proteo-R2), identity proofing versus authentication (ARTEX), promised income versus building money (SB Energy), how poll options shape answers (YouGov), training rights versus live access (Meta), laws without a signature and the presumption of denial (the chip bill), liveness (FaceStealer), elliptic curves and what a computer-checked proof covers (OpenAI), regressions and agent memory (Microsoft Photos), session cookies and evidence for AI claims (Paribu and HelloFresh), breadth versus depth in software (Everything), device fingerprinting and disclosure (Claude Desktop), trusted channels and a second route for approval (the payment firms), comprehensive laws and risk levels (China), secrets that outlive their sandbox (Mistral), changing requirements (EvolvingResearch), complements (Nvidia), and measured checks around a creative model (Agent Sprite Forge). Today added code versus weights (Gemini), master keys versus limited keys (the UK regulator), the proceeds of crime (Megaspeed), tail latency and P95 (MiniCPM-o), overfitted tests (Agent as a Bench), how a law moves through readings (China), and dependence on a service that has not agreed (Agent WeChat).",
+      "themes": [
+        "Models & Frontier",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "What is the difference between a model's code and its weights?",
+          "a": "The code describes how the model is built and run. The weights are the numbers it learned in training, and they are what lets someone run a working copy."
+        },
+        {
+          "q": "Why is a limit in the app's settings safer than one typed into the chat?",
+          "a": "The settings are enforced by ordinary software, while the agent can misread a chat instruction or be tricked into ignoring it."
+        },
+        {
+          "q": "Which law is Singapore using against Megaspeed?",
+          "a": "Its own law on the proceeds of crime, because the servers were allegedly bought with false declarations. The case is not about US export rules."
+        },
+        {
+          "q": "What does a P95 time of 0.88 seconds mean?",
+          "a": "About 95 out of 100 responses took 0.88 seconds or less, and about five took longer."
+        },
+        {
+          "q": "Why can random tests beat tests written by an AI?",
+          "a": "The AI designs its tests around failures it has seen, so they can miss mistakes of a different kind."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-29",
       "display_date": "December 29, 2026",
       "issue": 274,
