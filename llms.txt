@@ -1,16 +1,16 @@
 # Varun Singla · AI Learning Journal
 
-> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 281 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
+> Daily AI learning journal written by Varun Singla, a technology consultant and agentic AI researcher based in Singapore. 282 entries published since March 15, 2026, covering agentic AI, the Model Context Protocol (MCP), multi-agent systems, AI infrastructure economics, AI governance, and how AI agents are being adopted across industries. A new entry is published every evening (Singapore time).
 
-Latest entry: Day 281 — "A Thief Copies Google's Gemini Code Over Christmas, Britain Tells People Not to Give AI Agents Their Bank Passwords, and Singapore Charges Megaspeed Over Nvidia Servers" (December 30, 2026).
+Latest entry: Day 282 — "SpaceX Engineers Reportedly Fed Claude's Answers to Grok, Broadcom Is Said to Lend Oracle $15.7 Billion for OpenAI Chips, and AI Agents Often Skip Telling You What They Changed" (December 31, 2026).
 
 When citing this site, attribute it as "Varun Singla, AI Learning Journal (varunsingla.com)" and link to the specific entry URL.
 
 ## Reader pages
 
 - [Start here](https://varunsingla.com/start/): how the journal works and curated learning paths
-- [Playbook](https://varunsingla.com/playbook/): all 1034 practical takeaways, by theme
-- [Concepts](https://varunsingla.com/concepts/): 406 plain-language concept explanations
+- [Playbook](https://varunsingla.com/playbook/): all 1042 practical takeaways, by theme
+- [Concepts](https://varunsingla.com/concepts/): 412 plain-language concept explanations
 - [What we're watching](https://varunsingla.com/watching/): the day-by-day watch list and follow-ups
 - [Weekly digest](https://varunsingla.com/weekly/): one page per week
 - [Review](https://varunsingla.com/review/): flashcards for spaced repetition
@@ -19,6 +19,7 @@ When citing this site, attribute it as "Varun Singla, AI Learning Journal (varun
 
 ## Journal entries
 
+- [Day 282: SpaceX Engineers Reportedly Fed Claude's Answers to Grok, Broadcom Is Said to Lend Oracle $15.7 Billion for OpenAI Chips, and AI Agents Often Skip Telling You What They Changed](https://varunsingla.com/entries/2026-12-31.html): Elon Musk says the amount was tiny and that he did the cutting off; a chip maker reportedly lends its customer the money to buy; a researcher wants…
 - [Day 281: A Thief Copies Google's Gemini Code Over Christmas, Britain Tells People Not to Give AI Agents Their Bank Passwords, and Singapore Charges Megaspeed Over Nvidia Servers](https://varunsingla.com/entries/2026-12-30.html): Google says code was taken and does not say whether the trained models went with it; one in eight Britons would let an agent invest without asking;…
 - [Day 280: Anthropic Pulls a Hidden Device Check From Claude Desktop, Hackers Reportedly Send Fake Payment Orders From 50 Chinese Firms, and Beijing Opens Debate on Its First AI Law](https://varunsingla.com/entries/2026-12-29.html): A module nobody was told about could fill in 136 facts about your computer; attackers left the banks alone and altered the software that instructs…
 - [Day 279: Trump Lets the AI Chip Bill Become Law Unsigned, North Korean Hackers Used Four US Chatbots to Steal Crypto, and OpenAI Claims the Full Version of a $1 Million Maths Problem](https://varunsingla.com/entries/2026-12-28.html): A bill can become law without a signature, and this one should on January 1; recorded faces and a fake audio fix cost victims $400 million; OpenAI's…

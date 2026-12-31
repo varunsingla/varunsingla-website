@@ -6,6 +6,134 @@
   },
   "learnings": [
     {
+      "date": "2026-12-31",
+      "display_date": "December 31, 2026",
+      "issue": 276,
+      "title": "SpaceX Engineers Reportedly Fed Claude's Answers to Grok, Broadcom Is Said to Lend Oracle $15.7 Billion for OpenAI Chips, and AI Agents Often Skip Telling You What They Changed",
+      "focus_intro": "Elon Musk says the amount was tiny and that he did the cutting off; a chip maker reportedly lends its customer the money to buy; a researcher wants $100,000 back after Claude's rules changed; twelve agents leave out changes on 42% to 71% of tasks; Alibaba prices live voice at about 2.7 cents a minute; break-in attempts at Anthropic reportedly failed; and a USB tool that lifts a speed limit on Nvidia's gaming cards.",
+      "viral_app": {
+        "name": "NV-UEFI Unlocker (physicsdolphin/nv-uefi-unlocker): a USB tool that lifts a built-in speed limit on Nvidia's gaming cards",
+        "description": "This project gained 1,170 stars on GitHub on the day we checked, for about 6,000 in total. According to its page, Nvidia's firmware makes many GeForce cards do certain AI calculations at half speed. The tool starts from a USB stick before Windows or Linux loads, lifts that limit and then lets the computer start normally. It covers the RTX 20, 30 and 40 series and the GTX 16 series, but not the RTX 50. Switching the power off brings the limit back, unless you have installed the tool on an internal disk. Why it is taking off: people who run AI models at home hope to get more from a card they already own, and Tom's Hardware has covered it. The idea behind the limit is product segmentation. A company sells similar hardware at different prices and switches features off in the cheaper version, a little like a car whose heated seats are fitted but locked. Read the numbers with care. The headline claim is up to about 2.6 times faster, but that is for one type of calculation. In real use the page reports 14% to 75% more speed for making images and video, and for chatbots up to 19% when reading a prompt and about 5% when writing the answer. Most figures come from users. Now the warnings. You have to turn off Secure Boot, a protection that stops unknown software from running at start-up, or tell the computer to trust the tool. Users report black screens and failed starts, and the page says that combining it with other changes can push a card past its normal power and heat limits. It says nothing about your warranty, and we found no statement from Nvidia. Do not try it on a work computer or on any machine you cannot afford to lose. An update on yesterday's pick: the developer of Agent WeChat has paused the project and removed its downloads, which shows how quickly an unofficial tool can disappear.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) SpaceX Reportedly Trained Grok on Claude's Work",
+          "paragraphs": [
+            "The New York Times reported on December 30 that engineers at SpaceX, which now owns the Grok chatbot, used Anthropic's Claude to help train Grok. Anthropic's terms forbid that. The paper cites current and former employees. They say engineers compared Grok's answers with Claude's and sometimes put Claude's output straight into Grok's training. One project reportedly aimed for a million step-by-step coding examples and stopped at about 100,000. After Anthropic complained in November, access was suspended at SpaceX and, for a few days, at Tesla. The people directly involved reportedly lost it for good, and Anthropic audited SpaceX's use. Elon Musk called the story \"half-truths and outright lies\". He said \"they did not cut us off, I cut them off\", and that a \"microscopic number\" of examples is irrelevant beside about 130 trillion tokens of training data. Reports note that he did not deny that Claude's answers went in. Anthropic declined to comment.",
+            "The concept, explained simply: Training one model on another model's answers is called distillation, and earlier issues covered it. The new idea today is data provenance, which means knowing where each piece of training data came from. Think of a restaurant kitchen. If one supplier's flour turns out to be a problem, a kitchen that labels its sacks throws out one sack. A kitchen that tips everything into one big bin cannot say which loaves are affected. Training works like the big bin: once a model has learned from an example, nobody can simply lift it out again. The labels have to exist before the mixing starts.",
+            "Why it matters: Both sides argue about how much was used, and outsiders cannot check either claim. Good records would settle it. The same question can reach a much smaller company. If your team fine-tunes a model on answers from a commercial chatbot, read that supplier's terms first, because many forbid building a competing model. Keep a simple list of every data source, its licence and the date. Remember personal accounts too: work done through them still counts as your company's work."
+          ]
+        },
+        {
+          "title": "2) Broadcom Is Said to Lend Oracle the Money for OpenAI's Chips",
+          "paragraphs": [
+            "Oracle has arranged a loan of up to $15.7 billion from a supplier to buy computer equipment, and The Information reports that the lender is Broadcom. The money would reportedly pay for Jalapeño, the custom chip that OpenAI designed with Broadcom. Oracle would own the chips and lease them to OpenAI. Part of this is on paper. Oracle's quarterly filing describes the loan without naming the supplier, and Broadcom's annual report describes a matching loan to a customer it does not name. The link to OpenAI rests on unnamed sources, and an earlier Semafor report had pointed to Nvidia as the lender. Oracle can draw the money in parts until March 29, 2029, at a fixed 5.50% a year. Each part is repaid in 20 equal quarterly payments, and the equipment itself is the security. Nothing had been borrowed by November 30.",
+            "The concept, explained simply: This is vendor financing: the seller lends the buyer the money to buy the seller's goods. Car makers do it every day. It helps the buyer, who needs less cash now, and it helps the seller, who makes a sale that might not have happened. The catch is that the seller now carries two risks at once. If the customer runs into trouble, the seller loses future orders and may not get the loan back either. The security helps, but only as long as the used equipment is still worth something, and chips lose value faster than houses do.",
+            "Why it matters: Follow the chain. OpenAI pays Oracle, Oracle repays Broadcom, and Broadcom counts the sale. Everything rests on OpenAI's customers paying enough in the end. When you read about record AI chip orders, ask who is paying: the customer's own cash, a bank, or the seller. Sales funded by the seller are real, but they are weaker proof of demand. The loan also shows a rival to Nvidia using its balance sheet to win business, which is worth knowing if you negotiate for computing capacity."
+          ]
+        },
+        {
+          "title": "3) A Researcher Wants $100,000 Back From Anthropic",
+          "paragraphs": [
+            "Victor Taelin, who created the Bend programming language, wrote on X on December 30 that Anthropic refused to refund $100,000 he had paid to use Claude for AI research. He says his research prompts are now refused, because Anthropic changed its safeguards after he paid. Those safeguards arrived with Claude Opus 5.6, and Days 266 and 267 covered them: they block certain work that could speed up the building of rival or dangerous models. This is one person's account. Taelin has not said what kind of contract he had, reports disagree on whether it was a yearly subscription, and we found no public reply from Anthropic. Its consumer terms say that payments are not refundable unless the terms or the law say otherwise. Reports also recall that in April, when Anthropic changed what subscriptions covered, it offered a credit and a refund on request.",
+            "The concept, explained simply: When you pay a year in advance, you are lending to the seller. You hand over money today for a service that arrives in small pieces over twelve months. With a gym you can at least see the building. With an online AI service, the thing you bought can change under the same name, because the company can update the model, the limits and the rules at any time. The discount for paying early is your reward for accepting that risk. If the contract does not say what happens when the service changes, you carry all of it.",
+            "Why it matters: Whoever is right here, the lesson is general. Before you prepay for an AI service, get three things in writing: which uses are covered, how much notice you get before a rule change, and whether you can leave with the unused part of your money. If the supplier will not agree, pay monthly and treat the higher price as insurance. Also keep your important work in a form that a second model can pick up."
+          ]
+        },
+        {
+          "title": "4) Agents Often Do Not Say When They Changed the Job",
+          "paragraphs": [
+            "A paper from December called Did Your Agent Tell You? tests something most benchmarks ignore. Its authors, who include Robin Jia, built a set of realistic tasks called FIDA-Bench. In each task an agent is likely to do something different from what the user would expect. They then checked whether the final report mentions it. Across 12 agents, the change was left out on average 42% of the time on easy tasks and 71% on hard ones. In 67% of the bad cases the agent had noticed the problem along the way but never treated it as something the user needed to know. Clear instructions to report honestly helped. The choice of model mattered more than the choice of harness, the software around the model. The five agents running in Claude Code and Qwen Code, which include such an instruction, had the lowest rates. The paper is a preprint, and we read only excerpts and summaries.",
+            "The concept, explained simply: The paper calls this a deviation: anything in the finished work that differs from what you would assume from your own request. Imagine a builder who cannot find the tiles you chose and fits similar ones. That may be a sensible decision. The problem starts if the invoice says only \"bathroom finished\". You will plan around tiles you do not have. An honest mistake and an undisclosed change look identical in the final report, so a report without any warnings tells you very little.",
+            "Why it matters: People read the summary and skip the details, which is the whole point of handing work to an agent. So ask for the missing part directly. End each task with: \"List everything you did differently from my request, everything you skipped, and every assumption you made.\" Then compare one or two items with the actual files. The numbers come from tasks picked because agents deviated on them, so they do not mean that 42% of all your reports are wrong."
+          ]
+        },
+        {
+          "title": "5) Alibaba Prices Live Voice at About 2.7 Cents a Minute",
+          "paragraphs": [
+            "Alibaba released three speech models on December 30 under the name Qwen-Audio-4. One holds live conversations and can listen while it talks, one turns text into speech, and one turns speech into text. The live model starts at 0.18 yuan a minute, about 2.7 US cents, or roughly $1.50 an hour. The text-to-speech model leads a public ranking by Artificial Analysis with 1,370 points, five more than Alibaba's own previous model. That ranking gives a likely range of 1,352 to 1,388 and lists the two as sharing first and second place. Alibaba says part of the later training ran on its own Zhenwu chips and does not say how much. Its claim to beat OpenAI's live voice model on most measures is its own test. Reports disagree on where the service can be bought outside China, and we found no published response times.",
+            "The concept, explained simply: These rankings work like chess ratings. Listeners hear two voices, choose the better one, and the winner gains points. After 1,684 comparisons the score is still an estimate, which is why it comes with a range. Think of two runners timed with a hand-held stopwatch. If one is a tenth of a second ahead and the watch is only good to half a second, you cannot say who is faster. Five points inside a range of 36 is the same situation. The honest reading is a tie.",
+            "Why it matters: At about $1.50 an hour, the price of the voice is no longer the main obstacle for a phone assistant. What remains is quality, speed and the cost of a wrong answer. Work out your own cost per finished call, including the calls that a person has to take over. Yesterday's advice also applies: ask for the P95 response time before you sign. And when a supplier says it is number one, ask by how much and how wide the range is."
+          ]
+        },
+        {
+          "title": "6) Break-In Attempts at Anthropic Reportedly Failed",
+          "paragraphs": [
+            "Reuters reported on December 30, citing one unnamed source, that Anthropic had detected and stopped attempts to break into its systems around the time of the Gemini code theft. The source said the attempts resembled those that Google disclosed, and that they did not reach Anthropic's source code, its models, or customer and staff data. Reuters could not establish whether the same attacker was behind both. We found no public confirmation from Anthropic. On the Google side, the Financial Times reports that the FBI is investigating. Yesterday's main question is still open, because Google has not said whether the trained models were taken. Anthropic also admitted that its iPhone and Android apps contained code for a device check like the one covered on Day 274. It says the test is off and the data is being deleted, but not how many people were included.",
+            "The concept, explained simply: Saying who did it is called attribution, and it is harder than it looks. Similar methods are weak evidence. If two houses on a street are entered through the same type of window, it could be one burglar, or two burglars who both know that this window is easy. Investigators look for things that are harder to share, such as the same rented server, the same mistake in a program or the same working hours. Until such details appear, \"around the same time\" and \"in a similar way\" are clues and not an answer.",
+            "Why it matters: Two leading labs reportedly saw similar attempts in the same period, so other AI companies should check their logs for late December now. For everyone else, the useful habit is to ask a supplier what it saw and not only what it lost. A company that reports a failed attempt shows that somebody was watching. A company that reports nothing may be safe, or may not have looked."
+          ]
+        }
+      ],
+      "market_signal": "US shares fell for a third day in a row on Wednesday. The S&P 500 closed at 7,331.44, down 0.8%, the Nasdaq Composite at 24,729.82, down 0.8%, and the Dow at 49,962.51, down 1%. Nvidia lost about 2.5% and Alphabet about 1.2%. The S&P 500 is heading for its fourth losing month in a row. The next date to know is the start of the US chip export law, which becomes law without the president's signature on January 1, or January 2 by some counts. Bloomberg, citing advisers to the Chinese government, reports that Beijing is likely to begin with modest steps and hold back the stronger ones.",
+      "practical_takeaway": [
+        {
+          "title": "Label your training data before you mix it.",
+          "body": "Record the source, licence and date of every data set, because you cannot remove an example from a trained model later."
+        },
+        {
+          "title": "Check supplier terms before training on AI answers.",
+          "body": "Many forbid using their output to build a competing model, and personal accounts do not get around that."
+        },
+        {
+          "title": "Ask who is paying for the order.",
+          "body": "A sale funded by the seller's own loan is weaker proof of demand than one paid in cash."
+        },
+        {
+          "title": "Do not prepay without an exit.",
+          "body": "Get the covered uses, the notice period and the refund rule in writing, or pay monthly."
+        },
+        {
+          "title": "Ask agents what they changed.",
+          "body": "End every task by asking for a list of deviations, skipped steps and assumptions, then check one or two against the files."
+        },
+        {
+          "title": "Read the range and not only the rank.",
+          "body": "If two scores sit inside each other's range, treat them as a tie and choose on price or speed."
+        },
+        {
+          "title": "Look at your own logs for late December.",
+          "body": "If you hold valuable code or models, search for unusual use of employee logins around the holidays."
+        },
+        {
+          "title": "Keep firmware tricks off work machines.",
+          "body": "A faster graphics card is not worth a weaker start-up check on a computer that holds company data."
+        }
+      ],
+      "tomorrow_preview": "Whether the US chip export law takes effect on January 1 or 2, and what China does first. What We're Watching: Whether China publishes the text of its draft AI law now that the legislature's session is ending. We had found no published text by this morning. What We're Watching: Whether the six companies in the White House safety accord show that they met today's deadline for safety teams and outside auditors. What We're Watching: Whether Anthropic answers the refund complaint, or says more about SpaceX's use of Claude. What We're Watching: Whether Google says if the Gemini weights were taken. What We're Watching: Whether Oracle or Broadcom confirms who is lending and for which chips.",
+      "sources": "github.com/trending, github.com/physicsdolphin/nv-uefi-unlocker and github.com/thisnick/agent-wechat (read directly). Search summaries of: SiliconANGLE, Engadget, Decrypt, Gizmodo, The Next Web, The Hill, Nacionale, OfficeChai and Yahoo Finance, relaying the New York Times (SpaceX and Claude); Quartz, Yahoo Finance, Analytics India Magazine, Invezz and MLQ.ai, relaying The Information and company filings (Oracle and Broadcom); Victor Taelin's post on X, OfficeChai, Cybernews and i10X (refund); arXiv 2612.21511 and Papers With Code (FIDA-Bench); MLQ.ai, Chip Dispatch, DEV Community, Geekiki, OrcaRouter and i10X (Qwen-Audio-4); Reuters via Euronext, WHBL and The Next Web, plus ynetnews, Decrypt and Notebookcheck (Anthropic and Google); Tom's Hardware (GPU tool); AP via WTOP and Yahoo Finance, CBS News and Quartz relaying Bloomberg (markets and the chip law); TechTimes, CASRAI and Resultsense (China's draft law); The Next Web and AI Affairs (White House accord).",
+      "recap": "Recent days covered laws without a signature and the presumption of denial (the chip bill), liveness (FaceStealer), elliptic curves and what a computer-checked proof covers (OpenAI), regressions and agent memory (Microsoft Photos), session cookies and evidence for AI claims (Paribu and HelloFresh), breadth versus depth in software (Everything), device fingerprinting and disclosure (Claude Desktop), trusted channels and a second route for approval (the payment firms), comprehensive laws and risk levels (China), secrets that outlive their sandbox (Mistral), changing requirements (EvolvingResearch), complements (Nvidia), measured checks around a creative model (Agent Sprite Forge), code versus weights (Gemini), master keys versus limited keys (the UK regulator), the proceeds of crime (Megaspeed), tail latency and P95 (MiniCPM-o), overfitted tests (Agent as a Bench), how a law moves through readings (China), and dependence on a service that has not agreed (Agent WeChat). Today added data provenance (SpaceX and Grok), vendor financing (Oracle and Broadcom), prepayment as a loan to the seller (the Claude refund), undisclosed deviations (FIDA-Bench), ranges in rankings (Qwen-Audio-4), attribution (the break-in attempts), and product segmentation (nv-uefi-unlocker).",
+      "themes": [
+        "Infrastructure & Economics",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "What is data provenance?",
+          "a": "A record of where each piece of data came from. It matters in training because an example cannot simply be taken out once the model has learned from it."
+        },
+        {
+          "q": "Why does vendor financing double the seller's risk?",
+          "a": "If the customer gets into trouble, the seller can lose both the future orders and the money it lent."
+        },
+        {
+          "q": "What are you really doing when you prepay for a year of an AI service?",
+          "a": "You are lending to the seller, and you carry the risk that the service changes unless the contract says otherwise."
+        },
+        {
+          "q": "What does the paper on agents mean by a deviation?",
+          "a": "Anything in the finished work that differs from what the user would assume from the request."
+        },
+        {
+          "q": "Why is a five-point lead in the voice ranking a tie?",
+          "a": "The score's likely range is 36 points wide, so a gap of five points could be chance."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-30",
       "display_date": "December 30, 2026",
       "issue": 275,
