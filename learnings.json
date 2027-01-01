@@ -6,6 +6,129 @@
   },
   "learnings": [
     {
+      "date": "2027-01-01",
+      "display_date": "January 1, 2027",
+      "issue": 277,
+      "title": "China Publishes Its First AI Law for Comment, New US AI Rules Start on New Year's Day, and Anthropic Puts Security Ahead of Speed",
+      "focus_intro": "The Chinese draft can be read at last, and it reaches beyond China's borders; the US chip law and several state AI laws begin on the same day; Anthropic's chief says he would accept slower models for better locks; AI labs reportedly hire outside auditors in time; a $2.84 billion Pentagon deal has $20 million committed; AI analysts find patterns in pure noise; and a tool that lets an agent make videos on your own computer.",
+      "viral_app": {
+        "name": "Raea (shinyobjectz/raea): a free engine that lets an AI agent make videos, ads and small games on your own computer",
+        "description": "Raea, short for Render Anything Engine, gained 318 stars on GitHub on the day we checked, for about 9,600 in total. You describe what you want to a coding agent. The agent writes the scene as code, and raea turns that code into a video on your computer's graphics chip. It runs on Macs with Apple chips, Linux and Windows, and the local tool needs no account. You still pay for the agent you connect to it. Why it is taking off: when a video is code, a small change is cheap. Raea's own example is a campaign of 12 ads. Changing the price in all of them took 7.9 seconds, against more than 12 minutes with the two rival tools it compared. The reason is reuse. The 12 ads contain 12,084 frames, and raea says it drew only 2,062 of them, because the ads share most of their pictures. A baker does the same with one big bowl of dough for 12 cakes that differ only in the icing. Read the numbers with care: they are the developer's own test on one fast Mac, and the page admits that a script written for the other tools could share parts too. Two more cautions. It is often called open source, but its licence forbids using it to build a competing product, and each version becomes fully open only after two years. The current version, 0.3, cannot open projects made with 0.2 or earlier, and it has lost the desktop app and the timeline for now. The installer is a script that runs straight from the internet, so read it first or try it on a spare machine. Check every finished video yourself, above all prices and claims, because a mistake in shared code will appear in all 12 ads.",
+        "stats": []
+      },
+      "stats": [],
+      "sections": [
+        {
+          "title": "1) China Publishes the Draft of Its First AI Law",
+          "paragraphs": [
+            "The text that nobody could read two days ago is out. China's legislature published its draft artificial intelligence law on December 31 and is taking public comments until January 29. It has 81 articles. Companies that provide what the draft calls \"key AI\" would have to set up a safety management body, name responsible officers, test their systems and keep humans in oversight. Key AI comes in two kinds, general-purpose and sector-specific. Article 25 says training data must be obtained lawfully and must respect copyright law, but it does not create an exception for AI training, and it does not say that every work needs a licence. Article 26 gives users the rights in what they generate when no law or contract says otherwise. The start date is blank. Reports disagree on the size of the fines, so we leave the figures out. NPC Observer, which follows the legislature, expects a final law by the end of 2027. The concept, explained simply: One part of the draft is extraterritorial, which means the law can apply to people outside the country that wrote it. There are two routes. A foreign company that offers AI inside China is covered because its customers are there. Activity abroad can also be covered if it harms China's national security or public interest. Think of a food stall at a market. The market's hygiene rules apply to every stall, wherever the cook comes from. The second route goes further: the market also claims a say over a kitchen across town if its food makes the visitors ill. Europe's AI Act uses the first idea too, which is why companies outside Europe follow it.",
+            "Why it matters: If you sell an AI product in China, you now have a text to check yourself against and four weeks to comment. If you do not, the draft still shows where the world's second-largest AI market is heading on training data and ownership of output. Do not rebuild anything yet, because this is a first draft and the wording can change. A sensible step is one page that lists which of your systems might count as key AI and where their training data came from."
+          ]
+        },
+        {
+          "title": "2) New US AI Rules Start on New Year's Day",
+          "paragraphs": [
+            "Several US laws that touch AI begin on January 1. The Export Controls Modernization Act is reported to have become law without President Trump's signature, as expected. It stops sales of Nvidia's advanced Blackwell chips to China, requires location checks on exported chips and triples the maximum fine to $1.2 million per violation. China has repeated that it will respond but has named no step. In New York, the RAISE Act makes developers of the largest models report critical safety incidents within 72 hours, and the biggest ones must also publish a safety framework. Illinois has a similar 72-hour rule. In Colorado, companies that use automated systems for important decisions about people must tell them, explain a bad outcome within 30 days and offer correction and human review. California has started a four-year halt on selling toys with a companion chatbot to children under 16. The concept, explained simply: Colorado's rule is about an adverse decision, which is a decision that goes against you, such as a refused loan or a rejected job application. When a person refuses you, you can ask why. When software does it, the clerk may not know either. The rule gives you three things in order: a notice that a machine was involved, the main reasons, and a way to correct wrong data and have a person look again. It works like a marked exam. A grade alone teaches you nothing, but a grade with comments lets you see whether the marker misread your answer.",
+            "Why it matters: These laws ask for things that take time to build. A company cannot explain a decision in 30 days if it did not save what the system saw on the day, and it cannot report an incident in 72 hours if nobody has agreed what counts as one. If you use AI for hiring, lending, insurance or housing and have customers in Colorado, start with the log. The state's detailed rules are reported to take effect on January 14. Some of these summaries differ in detail, so check the statute or ask a lawyer before you act."
+          ]
+        },
+        {
+          "title": "3) Anthropic Says Security Comes Before Speed in 2027",
+          "paragraphs": [
+            "Yesterday's report about failed break-in attempts at Anthropic is now confirmed. Chief executive Dario Amodei wrote on X on December 30 that the attackers did not get in. He added that who resists an attack and who falls prey to one \"can involve a lot of luck\". Security will be the company's top priority for the new year, he said, even if that slows its models down, and some of its best model-building staff have moved to security work in recent months. Anthropic had already pushed the start of training for its next model from November to January. Amodei also said the company is \"broadly supportive\" of laws that would tie the computing power a lab may use for AI research to clear security milestones. He named no bill. He also said he would rather block training or release when a model becomes more capable and the protection has not kept up.",
+            "The concept, explained simply: Tying computing power to security works like a building permit. A builder may put up three floors with one staircase. To add ten more floors, the builder must first show a second staircase and a sprinkler system. Nobody bans tall buildings. The permit simply makes the safety work come first, because afterwards the owner has little reason to pay for it. It also solves a problem between rivals. A lab that stops to fix its locks loses time to one that does not, unless the same rule holds for both. Why it matters: Notice who is speaking. Anthropic already spends heavily on security, so a rule like this would cost it less than a smaller rival, and that is worth remembering when any company asks for regulation. The idea can still be a good one. For your own projects, copy the order of work: decide now which security step must be finished before an AI system gets more data, more users or more permissions, and write it down before the pressure to launch begins."
+          ]
+        },
+        {
+          "title": "4) AI Labs Reportedly Hire Outside Auditors in Time",
+          "paragraphs": [
+            "Another open question from yesterday has a first answer. Semafor reported on December 31 that OpenAI, Anthropic, Meta and other companies have hired independent monitors and set up board committees, as the White House accord asked them to do by that day. The report relies on Jay Clayton, the Director of National Intelligence. We found no names of auditors, and no statement of what they may look at. The accord is voluntary, and a company that misses a date faces no penalty. Google, SpaceX and Nvidia signed it in September, and Amazon and Microsoft joined in December. The next date is January 31, when the companies are due to have common standards for their internal controls. Bloomberg notes that there is no deadline for finishing an audit.",
+            "The concept, explained simply: Being hired and having audited are two different things. An audit has three parts: the scope, which says what the auditor may see; the standard, which says what good looks like; and the report, which says who gets to read the result. Imagine a house inspection before you buy. An inspector who is not allowed into the cellar, has no checklist and reports only to the seller has still been hired. You would not pay much for that inspection. At the moment the labs have the inspector, and the checklist is due at the end of the month. Why it matters: This is real progress compared with a promise, and it is also the easiest step. When a supplier tells you that its AI is independently audited, ask three short questions: what did the auditor look at, against which standard, and may I read the report? A good answer names all three. If the answer is only the name of a well-known firm, you have learned who was paid and little else."
+          ]
+        },
+        {
+          "title": "5) A $2.84 Billion Pentagon Deal Has $20 Million Committed",
+          "paragraphs": [
+            "The Midas Project, a group that watches AI companies, found a Pentagon agreement with SpaceX in public contract records and published it on December 29. The Pentagon's AI office signed it on September 22 without an open competition. Headlines say $2.84 billion. The record shows three numbers: $20 million committed so far, about $915 million for the first term to April 2028, and about $2.84 billion if every option is used until April 2031. The public description says only \"SpaceX experimental purchases\". A Pentagon official said the office had spoken to several vendors before the award and can change or end the programme after the $20 million phase, but did not say what is being tested. We found nothing that links the deal to the Grok chatbot. The Pentagon's inspector general opened an audit of contract award controls in November, and its notice did not name SpaceX.",
+            "The concept, explained simply: The big number is a ceiling, the most that could ever be paid. The small one is the obligation, the money that is legally set aside. Compare it with a credit card. A card with a limit of $10,000 does not mean you have spent $10,000, and a shop cannot count on it. The options in between are like a hotel booking that you may extend night by night: the price is agreed, and the stay is your choice. News reports often quote the ceiling because it is the largest figure on the page.",
+            "Why it matters: The same trap appears in company news about AI, where \"up to\" can hide a very small first payment. When you read a deal, look for three figures: paid or committed now, expected in the first term, and the maximum. The lack of competition is a fair question of its own, whatever the size. It also matters for your own purchasing. A low commitment with options gives the buyer a cheap way out, so ask for that structure when you try a new AI supplier."
+          ]
+        },
+        {
+          "title": "6) AI Analysts Lose Count and Report Noise",
+          "paragraphs": [
+            "A December paper by Peter Eldridge, Mateusz Faltyn and Minh Nguyen tests what happens when an AI agent is told to search a database for interesting customer groups. The authors built some databases with no real pattern in them at all. Left to themselves, agents running on four leading models still reported a finding in 18 of 28 sessions, and in 21 of 28 when the test was repeated. Two smaller open models did so in 111 of 112. Most of the leading models were also wrong by about ten times when asked how many ideas they had tried. Telling the agent to behave like a statistician brought false findings in the first test down to zero, but it then found only 13.9% of the real patterns. Clear step-by-step instructions did better in the second test: 3 false alarms in 28, with 43.1% of the real patterns found. The data was artificial and the paper is a preprint.",
+            "The concept, explained simply: The paper calls the first failure multiplicity amnesia: the agent forgets how many things it has tested. Toss a coin ten times and ten heads looks like a miracle. Ask a thousand people to do it, and one of them will probably manage it by pure chance. If that person walks into your office and you never hear about the other 999, you will believe in a magic coin. An agent that checks hundreds of customer groups and shows you the best one is doing the same thing, and it does not mention the others. Why it matters: Many teams now ask an agent to \"find something interesting\" in their sales data. This is the request that goes wrong. Ask for the number of groups it checked along with the result, and have your system count the queries, because the agent's own count is unreliable. Then hold back part of the data and see whether the finding appears there too. Avoid the opposite mistake as well. An agent that is told only to be strict may stay silent about things that are real."
+          ]
+        }
+      ],
+      "market_signal": "US shares ended 2026 with a fourth losing day in a row. The S&P 500 closed at 7,265.61, down 0.9%, the Nasdaq Composite at 24,493.17, down about 1%, and the Dow at 49,520.78, down 0.9%. For the year the S&P 500 gained about 6.1%, its weakest result in three years, the Nasdaq about 5.4% and the Dow about 3%. Nvidia reportedly lost nearly 30% over the year, far worse than the market around it. US markets are closed today. The next date for AI investors is January 5, when more Anthropic stock can be sold.",
+      "practical_takeaway": [
+        {
+          "title": "Save what the system saw.",
+          "body": "If software helps decide about people, store the inputs and the main reasons on the day, because you cannot rebuild them later."
+        },
+        {
+          "title": "Agree now what counts as an incident.",
+          "body": "A 72-hour reporting clock is too short to start with a debate about definitions."
+        },
+        {
+          "title": "Read the Chinese draft only as a draft.",
+          "body": "List the systems and training data it might touch, and wait for the next version before you change a product."
+        },
+        {
+          "title": "Put the lock before the launch.",
+          "body": "Name the security step that must be finished before an AI system gets more data, users or permissions."
+        },
+        {
+          "title": "Ask three questions about any audit.",
+          "body": "What was examined, against which standard, and who may read the report?"
+        },
+        {
+          "title": "Look for the committed amount.",
+          "body": "When a deal says \"up to\", find the sum that is set aside today and treat the rest as an option."
+        },
+        {
+          "title": "Count the attempts as well as the finding.",
+          "body": "Have your system log every query an AI analyst runs, then test its best result on data it has not seen."
+        },
+        {
+          "title": "Check shared parts twice.",
+          "body": "When one piece of code feeds many videos, pages or emails, one mistake reaches all of them."
+        }
+      ],
+      "tomorrow_preview": "What China does first now that the US chip law is reported to be in force. What We're Watching: Whether lawyers agree on what counts as \"key AI\" in the Chinese draft, and on the size of the fines. What We're Watching: Whether any lab names its outside auditor or says what the auditor may see. What We're Watching: Whether anyone asks a court to block New York's RAISE Act or the other new state laws. What We're Watching: Whether Anthropic starts training its next model in January as planned, and how its shares behave from January 5. What We're Watching: Whether Google says if the Gemini weights were taken.",
+      "sources": "github.com/trending, github.com/shinyobjectz/raea and github.com/eldridzakis/signal-guard (read directly). Search summaries of: National Law Review, China Fact Check, AI Affairs, AGI Hunt and Digg, with NPC Observer's forecast (China's draft law); CNBC, Chip Dispatch and Particle (chip law); Legal500, Davis Wright Tremaine, Let's Data Science, the Colorado Attorney General's office, i10X, CalMatters, Fenwick, FindLaw and The Boston Report (state laws); The Decoder, Invezz, The Statesman, BleepingComputer, CASRAI, VentureBeat and Unite.AI (Anthropic); Semafor, as relayed by Crypto Briefing and lavx.hu, plus The Next Web and Bloomberg Government (White House accord); Military.com, The New Republic via Yahoo, The Inference, MLQ.ai and Chip Dispatch (Pentagon and SpaceX); arXiv 2612.15333 (AI data analysts); AlphaSignal and explainx.ai (raea); Yahoo Finance, CNN, TheStreet and MLQ.ai (markets).",
+      "recap": "Recent days covered trusted channels and a second route for approval (the payment firms), device fingerprinting (Claude Desktop), secrets that outlive their sandbox (Mistral), changing requirements (EvolvingResearch), complements (Nvidia), code versus weights (Gemini), master keys versus limited keys (the UK regulator), the proceeds of crime (Megaspeed), tail latency and P95 (MiniCPM-o), overfitted tests (Agent as a Bench), how a law moves through readings (China), dependence on a service that has not agreed (Agent WeChat), data provenance (SpaceX and Grok), vendor financing (Oracle and Broadcom), prepayment as a loan to the seller (the Claude refund), undisclosed deviations (FIDA-Bench), ranges in rankings (Qwen-Audio-4), attribution (the break-in attempts) and product segmentation (nv-uefi-unlocker). Today added extraterritorial laws (China's draft), adverse decisions and the right to an explanation (Colorado), security milestones as a building permit (Anthropic), the scope, standard and report of an audit (the White House accord), ceiling versus obligation (the Pentagon and SpaceX), multiplicity amnesia (AI data analysts), and reuse of shared work (raea).",
+      "themes": [
+        "Enterprise & Strategy",
+        "Governance & Safety"
+      ],
+      "quiz": [
+        {
+          "q": "What does it mean that a law is extraterritorial?",
+          "a": "It can apply to people or companies outside the country that wrote it, for example because their customers are inside."
+        },
+        {
+          "q": "What does Colorado's law give you after an adverse decision by software?",
+          "a": "A notice that a machine was involved, the main reasons, and a way to correct wrong data and ask for human review."
+        },
+        {
+          "q": "What is the difference between a contract's ceiling and its obligation?",
+          "a": "The ceiling is the most that could ever be paid. The obligation is the money legally set aside now."
+        },
+        {
+          "q": "What is multiplicity amnesia?",
+          "a": "An agent forgets how many ideas it has tested, so it presents a lucky pattern as a real finding."
+        },
+        {
+          "q": "Which three things tell you what an audit is worth?",
+          "a": "Its scope, the standard it used, and who gets to read the report."
+        }
+      ],
+      "schema": 3
+    },
+    {
       "date": "2026-12-31",
       "display_date": "December 31, 2026",
       "issue": 276,
